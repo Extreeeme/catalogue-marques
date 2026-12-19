@@ -1,11 +1,12 @@
 {
   "format": 1,
-  "version": 2026121903,
+  "version": 2026121904,
   "publishedOn": "2026-12-19",
   "groups": [
     {
       "id": "nestle",
       "name": "Nestlé",
+      "aisle": "geants",
       "aliases": [
         "Société des Produits Nestlé S.A.",
         "Nestlé France",
@@ -200,11 +201,13 @@
           "source": "https://en.wikipedia.org/wiki/List_of_Nestl%C3%A9_brands",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 28557
     },
     {
       "id": "ferrero",
       "name": "Ferrero",
+      "aisle": "sucre",
       "brands": [
         {
           "name": "Nutella",
@@ -335,11 +338,13 @@
       "aliases": [
         "Carambar & Co",
         "Ferrero France"
-      ]
+      ],
+      "products": 6245
     },
     {
       "id": "lactalis",
       "name": "Lactalis",
+      "aisle": "lait",
       "brands": [
         {
           "name": "Président",
@@ -509,11 +514,13 @@
             }
           ]
         }
-      ]
+      ],
+      "products": 5649
     },
     {
       "id": "coca-cola",
       "name": "Coca-Cola",
+      "aisle": "geants",
       "aliases": [
         "The Coca-Cola Company",
         "Coca-Cola Company"
@@ -621,11 +628,13 @@
           "source": "https://en.wikipedia.org/wiki/Costa_Coffee",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 10172
     },
     {
       "id": "danone",
       "name": "Danone",
+      "aisle": "geants",
       "aliases": [
         "Danone Belux nv",
         "Danone France"
@@ -788,11 +797,13 @@
           "source": "https://www.danone.com/content/dam/corp/global/danonecom/investors/aide-memoire/2026/danoneQ32026aidememoire.pdf",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 13071
     },
     {
       "id": "pepsico",
       "name": "PepsiCo",
+      "aisle": "geants",
       "aliases": [
         "PepsiCo France"
       ],
@@ -898,11 +909,13 @@
           "source": "https://en.wikipedia.org/wiki/Aquafina",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 15287
     },
     {
       "id": "mondelez",
       "name": "Mondelez",
+      "aisle": "geants",
       "aliases": [
         "Mondelez International",
         "Mondelez France",
@@ -1052,11 +1065,13 @@
           "source": "https://fr.wikipedia.org/wiki/Mondelez_International",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 13452
     },
     {
       "id": "mars",
       "name": "Mars",
+      "aisle": "geants",
       "aliases": [
         "Mars Wrigley",
         "Mars Incorporated",
@@ -1252,11 +1267,13 @@
           "source": "https://en.wikipedia.org/wiki/Kellanova",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 13189
     },
     {
       "id": "unilever",
       "name": "Unilever",
+      "aisle": "geants",
       "brands": [
         {
           "name": "Amora",
@@ -1318,11 +1335,13 @@
           "source": "https://fr.wikipedia.org/wiki/Unilever",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 10900
     },
     {
       "id": "savencia",
       "name": "Savencia",
+      "aisle": "lait",
       "aliases": [
         "Savencia Fromage & Dairy"
       ],
@@ -1426,11 +1445,13 @@
           "source": "https://fr.wikipedia.org/wiki/Carr%C3%A9_Frais",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 2299
     },
     {
       "id": "bel",
       "name": "Bel",
+      "aisle": "lait",
       "aliases": [
         "Groupe Bel",
         "Fromageries Bel"
@@ -1522,11 +1543,13 @@
           "source": "https://www.groupe-bel.com/nos-marques/",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 3136
     },
     {
       "id": "sodiaal",
       "name": "Sodiaal",
+      "aisle": "lait",
       "brands": [
         {
           "name": "Yoplait",
@@ -1600,11 +1623,13 @@
           "source": "https://fr.wikipedia.org/wiki/Sodiaal",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 3776
     },
     {
       "id": "andros",
       "name": "Andros",
+      "aisle": "sucre",
       "brands": [
         {
           "name": "Andros",
@@ -1649,11 +1674,13 @@
       ],
       "aliases": [
         "Novandie"
-      ]
+      ],
+      "products": 3545
     },
     {
       "id": "barilla",
       "name": "Barilla",
+      "aisle": "epicerie",
       "aliases": [
         "Barilla G. e R. Fratelli SpA",
         "Barilla Sverige AB",
@@ -1724,11 +1751,13 @@
           "source": "https://fr.wikipedia.org/wiki/Barilla",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 2693
     },
     {
       "id": "kraft-heinz",
       "name": "Kraft Heinz",
+      "aisle": "geants",
       "brands": [
         {
           "name": "Heinz",
@@ -1777,11 +1806,13 @@
           "source": "https://en.wikipedia.org/wiki/Kraft_Heinz",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 4043
     },
     {
       "id": "general-mills",
       "name": "General Mills",
+      "aisle": "geants",
       "aliases": [
         "General Mills Iberica S.A.U.",
         "General Mills France",
@@ -1857,11 +1888,13 @@
           "source": "https://fr.wikipedia.org/wiki/General_Mills",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 5356
     },
     {
       "id": "ecotone",
       "name": "Ecotone",
+      "aisle": "bio",
       "brands": [
         {
           "name": "Bjorg",
@@ -1928,11 +1961,13 @@
           "source": "https://fr.wikipedia.org/wiki/Ecotone_(entreprise)",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 4135
     },
     {
       "id": "nutrition-sante",
       "name": "Nutrition & Santé",
+      "aisle": "bio",
       "aliases": [
         "Nutrition et Santé"
       ],
@@ -1955,11 +1990,13 @@
           "source": "https://www.lsa-conso.fr/gerlinea/",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 1339
     },
     {
       "id": "suntory",
       "name": "Suntory",
+      "aisle": "boissons",
       "aliases": [
         "Orangina Suntory France",
         "Orangina Schweppes France"
@@ -2023,11 +2060,13 @@
           "source": "https://fr.wikipedia.org/wiki/Suntory",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 3071
     },
     {
       "id": "avril",
       "name": "Avril",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "Lesieur",
@@ -2067,11 +2106,13 @@
           "source": "https://fr.wikipedia.org/wiki/Avril_(entreprise)",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 941
     },
     {
       "id": "bonduelle",
       "name": "Bonduelle",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "Bonduelle",
@@ -2083,11 +2124,13 @@
           "source": "https://bonduelle.com/en/activities-brands/cassegrain/",
           "verifiedOn": "2026-12-18"
         }
-      ]
+      ],
+      "products": 1900
     },
     {
       "id": "abf",
       "name": "Associated British Foods",
+      "aisle": "epicerie",
       "aliases": [
         "The Jordans & Ryvita Company Limited - A Division of ABF Grain Products Limited"
       ],
@@ -2137,11 +2180,13 @@
           "source": "https://en.wikipedia.org/wiki/Associated_British_Foods",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 2657
     },
     {
       "id": "lindt",
       "name": "Lindt & Sprüngli",
+      "aisle": "sucre",
       "aliases": [
         "Lindt Sprungli SAS"
       ],
@@ -2184,11 +2229,13 @@
           "source": "https://fr.wikipedia.org/wiki/Lindt_&_Spr%C3%BCngli",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 6695
     },
     {
       "id": "thai-union",
       "name": "Thai Union",
+      "aisle": "viande",
       "brands": [
         {
           "name": "Petit Navire",
@@ -2220,11 +2267,13 @@
           "source": "https://en.wikipedia.org/wiki/Thai_Union_Group",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 1500
     },
     {
       "id": "limagrain",
       "name": "Limagrain",
+      "aisle": "sucre",
       "aliases": [
         "Jacquet Brossard"
       ],
@@ -2247,11 +2296,13 @@
           "source": "https://fr.wikipedia.org/wiki/Brossard_(marque)",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 741
     },
     {
       "id": "bolton",
       "name": "Bolton",
+      "aisle": "viande",
       "brands": [
         {
           "name": "Saupiquet",
@@ -2283,22 +2334,26 @@
           "source": "https://en.wikipedia.org/wiki/Bolton_Group",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 1376
     },
     {
       "id": "fleury-michon",
       "name": "Fleury Michon",
+      "aisle": "viande",
       "brands": [
         {
           "name": "Fleury Michon",
           "source": "https://www.fleurymichon.fr/sites/default/files/telechargements/pdf/2026-05/2025_Rapport%20int%C3%A9gr%C3%A9.pdf",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 1914
     },
     {
       "id": "pasquier",
       "name": "Pasquier",
+      "aisle": "sucre",
       "brands": [
         {
           "name": "Pasquier",
@@ -2323,11 +2378,13 @@
           "source": "https://fr.wikipedia.org/wiki/Brioche_Pasquier",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 898
     },
     {
       "id": "norac",
       "name": "Norac",
+      "aisle": "sucre",
       "aliases": [
         "Norac Foods",
         "Groupe Norac"
@@ -2357,11 +2414,13 @@
           "source": "https://www.noracfoods.com/fr/groupenorac/",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 1073
     },
     {
       "id": "ethiquable",
       "name": "Ethiquable",
+      "aisle": "bio",
       "brands": [
         {
           "name": "Ethiquable",
@@ -2373,11 +2432,13 @@
           "source": "https://fr.wikipedia.org/wiki/Ethiquable",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 725
     },
     {
       "id": "froneri",
       "name": "Froneri",
+      "aisle": "surgeles",
       "stakes": [
         {
           "groupID": "nestle",
@@ -2407,11 +2468,13 @@
           "source": "https://fr.wikipedia.org/wiki/Froneri",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 427
     },
     {
       "id": "starbucks",
       "name": "Starbucks",
+      "aisle": "boissons",
       "aliases": [
         "Starbucks Coffee Company"
       ],
@@ -2429,11 +2492,13 @@
           "source": "https://www.sec.gov/Archives/edgar/data/0000829224/000082922426000162/sbux-20260927.htm",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 2263
     },
     {
       "id": "loreal",
       "name": "L’Oréal",
+      "aisle": "geants",
       "stakes": [
         {
           "groupID": "nestle",
@@ -2526,11 +2591,13 @@
           "source": "https://fr.wikipedia.org/wiki/L'Or%C3%A9al",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 1114
     },
     {
       "id": "casa-tarradellas",
       "name": "Casa Tarradellas",
+      "aisle": "viande",
       "brands": [
         {
           "name": "Herta",
@@ -2545,11 +2612,13 @@
           "source": "https://es.wikipedia.org/wiki/Casa_Tarradellas",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 1268
     },
     {
       "id": "magnum",
       "name": "Magnum Ice Cream",
+      "aisle": "surgeles",
       "aliases": [
         "The Magnum Ice Cream Company"
       ],
@@ -2602,11 +2671,13 @@
           "source": "https://fr.wikipedia.org/wiki/Carte_d%27Or",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 2084
     },
     {
       "id": "tropicana",
       "name": "Tropicana",
+      "aisle": "boissons",
       "aliases": [
         "Tropicana Brands Group"
       ],
@@ -2632,11 +2703,13 @@
           "source": "https://en.wikipedia.org/wiki/Tropicana_Brands_Group",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 1537
     },
     {
       "id": "monster",
       "name": "Monster",
+      "aisle": "boissons",
       "aliases": [
         "Monster Beverage",
         "Monster Beverage Corporation"
@@ -2663,11 +2736,13 @@
           "source": "https://en.wikipedia.org/wiki/Monster_Beverage",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 1827
     },
     {
       "id": "lipton",
       "name": "Lipton",
+      "aisle": "boissons",
       "aliases": [
         "Pepsi Lipton"
       ],
@@ -2719,11 +2794,13 @@
             }
           ]
         }
-      ]
+      ],
+      "products": 3046
     },
     {
       "id": "regilait",
       "name": "Régilait",
+      "aisle": "lait",
       "stakes": [
         {
           "groupID": "sodiaal",
@@ -2744,11 +2821,13 @@
           "source": "https://fr.wikipedia.org/wiki/R%C3%A9gilait",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 102
     },
     {
       "id": "keurig-dr-pepper",
       "name": "Keurig Dr Pepper",
+      "aisle": "boissons",
       "stakes": [
         {
           "groupID": "suntory",
@@ -2768,11 +2847,13 @@
           "source": "https://en.wikipedia.org/wiki/Keurig_Dr_Pepper",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 582
     },
     {
       "id": "lea-nature",
       "name": "Léa Nature",
+      "aisle": "bio",
       "brands": [
         {
           "name": "Jardin Bio étic",
@@ -2802,11 +2883,13 @@
           "source": "https://www.ekibio.fr/",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 2852
     },
     {
       "id": "happyvore",
       "name": "HappyVore",
+      "aisle": "bio",
       "aliases": [
         "Les Nouveaux Fermiers"
       ],
@@ -2816,11 +2899,13 @@
           "source": "https://happyvore.com/pages/mentions-legales",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 85
     },
     {
       "id": "intersnack",
       "name": "Intersnack",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "Vico",
@@ -2835,11 +2920,13 @@
           "source": "https://en.wikipedia.org/wiki/Tyrrells_(crisps)",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 773
     },
     {
       "id": "st-michel",
       "name": "St Michel",
+      "aisle": "sucre",
       "stakes": [
         {
           "groupID": "andros",
@@ -2857,11 +2944,13 @@
           "source": "https://fr.wikipedia.org/wiki/St_Michel_Biscuits",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 900
     },
     {
       "id": "pastacorp",
       "name": "Pastacorp",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "Lustucru",
@@ -2876,11 +2965,13 @@
             }
           ]
         }
-      ]
+      ],
+      "products": 693
     },
     {
       "id": "ebro",
       "name": "Ebro Foods",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "Lustucru Sélection",
@@ -2897,11 +2988,13 @@
           "source": "https://fr.wikipedia.org/wiki/Taureau_ail%C3%A9",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 381
     },
     {
       "id": "lotus-bakeries",
       "name": "Lotus Bakeries",
+      "aisle": "sucre",
       "brands": [
         {
           "name": "nākd",
@@ -2916,22 +3009,26 @@
           "source": "https://fr.wikipedia.org/wiki/Lotus_Bakeries",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 291
     },
     {
       "id": "lucien-georgelin",
       "name": "Lucien Georgelin",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "Lucien Georgelin",
           "source": "https://www.lucien-georgelin.com/en/content/25-lucien-georgelin",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 776
     },
     {
       "id": "laita",
       "name": "Laïta",
+      "aisle": "lait",
       "stakes": [
         {
           "groupID": "terrena",
@@ -2946,11 +3043,13 @@
           "source": "https://fr.wikipedia.org/wiki/Paysan_breton_(marque)",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 432
     },
     {
       "id": "fosun-sanyuan",
       "name": "Fosun et Sanyuan",
+      "aisle": "lait",
       "brands": [
         {
           "name": "St Hubert",
@@ -2960,77 +3059,91 @@
           "source": "https://fr.wikipedia.org/wiki/St_Hubert",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 468
     },
     {
       "id": "altho",
       "name": "Altho",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "Brets",
           "source": "https://fr.wikipedia.org/wiki/Altho",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 403
     },
     {
       "id": "copag",
       "name": "COPAG",
+      "aisle": "lait",
       "brands": [
         {
           "name": "Jaouda",
           "source": "https://fr.le360.ma/economie/jaouda-domine-le-classement-des-marques-locales-de-grande-consommation_U22ETEZOLVGY3FRU6T54VAYAZE/",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 216
     },
     {
       "id": "rigoni",
       "name": "Rigoni di Asiago",
+      "aisle": "sucre",
       "brands": [
         {
           "name": "Rigoni di Asiago",
           "source": "https://fr.wikipedia.org/wiki/Rigoni_di_Asiago",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 485
     },
     {
       "id": "funkie",
       "name": "Funkie",
+      "aisle": "sucre",
       "brands": [
         {
           "name": "Funkie",
           "source": "https://www.maddyness.com/2025/02/19/funkie-la-pate-a-tartiner-saine-soutenue-par-patrick-bruel-sur-le-plateau-de-qui-veut-etre-mon-associe/",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 17
     },
     {
       "id": "dr-schar",
       "name": "Dr. Schär",
+      "aisle": "bio",
       "brands": [
         {
           "name": "Schär",
           "source": "https://drschaer.com/uk/a/family-owned",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 755
     },
     {
       "id": "sodebo",
       "name": "Sodebo",
+      "aisle": "viande",
       "brands": [
         {
           "name": "Sodebo",
           "source": "https://fr.wikipedia.org/wiki/Sodebo",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 254
     },
     {
       "id": "gullon",
       "name": "Gullón",
+      "aisle": "sucre",
       "brands": [
         {
           "name": "Gullón",
@@ -3041,22 +3154,26 @@
           "source": "https://es.wikipedia.org/wiki/Galletas_Gull%C3%B3n",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 666
     },
     {
       "id": "la-fournee-doree",
       "name": "La Fournée Dorée",
+      "aisle": "sucre",
       "brands": [
         {
           "name": "La Fournée Dorée",
           "source": "https://www.reussir.fr/lesmarches/20-ans-la-fournee-doree-met-les-bouchees-doubles",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 349
     },
     {
       "id": "terrena",
       "name": "Terrena",
+      "aisle": "viande",
       "brands": [
         {
           "name": "Tipiak",
@@ -3076,22 +3193,26 @@
           "source": "https://www.reussir.fr/articles/la-fusion-de-terrena-et-agrial-confirmee-pour-devenir-orizera-la-premiere-cooperative-de",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 1336
     },
     {
       "id": "post",
       "name": "Post Holdings",
+      "aisle": "sucre",
       "brands": [
         {
           "name": "Weetabix",
           "source": "https://en.wikipedia.org/wiki/Post_Holdings",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 194
     },
     {
       "id": "olga",
       "name": "Olga",
+      "aisle": "bio",
       "aliases": [
         "Triballat Noyal"
       ],
@@ -3127,11 +3248,13 @@
           "source": "https://fr.wikipedia.org/wiki/Olga_(entreprise)",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 1232
     },
     {
       "id": "pladis",
       "name": "Pladis",
+      "aisle": "sucre",
       "brands": [
         {
           "name": "McVitie’s",
@@ -3143,11 +3266,13 @@
           "source": "https://fr.wikipedia.org/wiki/Pladis",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 1201
     },
     {
       "id": "pagen",
       "name": "Pågen",
+      "aisle": "sucre",
       "brands": [
         {
           "name": "Krisprolls",
@@ -3162,11 +3287,13 @@
             }
           ]
         }
-      ]
+      ],
+      "products": 308
     },
     {
       "id": "sill",
       "name": "Sill Entreprises",
+      "aisle": "lait",
       "brands": [
         {
           "name": "Malo",
@@ -3183,11 +3310,13 @@
           "source": "https://fr.wikipedia.org/wiki/Sill_Entreprises",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 535
     },
     {
       "id": "picard",
       "name": "Picard",
+      "aisle": "magasins",
       "brands": [
         {
           "name": "Picard",
@@ -3197,11 +3326,13 @@
           "source": "https://fr.wikipedia.org/wiki/Picard_Surgel%C3%A9s",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 3922
     },
     {
       "id": "ldc",
       "name": "LDC",
+      "aisle": "viande",
       "brands": [
         {
           "name": "Le Gaulois",
@@ -3228,11 +3359,13 @@
           "source": "https://fr.wikipedia.org/wiki/LDC_(entreprise)",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 8136
     },
     {
       "id": "agrial",
       "name": "Agrial",
+      "aisle": "epicerie",
       "aliases": [
         "Eurial"
       ],
@@ -3255,11 +3388,13 @@
           "source": "https://fr.wikipedia.org/wiki/Eurial",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 1130
     },
     {
       "id": "alma",
       "name": "Alma",
+      "aisle": "boissons",
       "aliases": [
         "Groupe Alma"
       ],
@@ -3294,33 +3429,39 @@
           "source": "https://fr.wikipedia.org/wiki/Groupe_Alma",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 406
     },
     {
       "id": "cvc",
       "name": "CVC Capital Partners",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "Panzani",
           "source": "https://fr.wikipedia.org/wiki/Panzani",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 1147
     },
     {
       "id": "nomad-foods",
       "name": "Nomad Foods",
+      "aisle": "surgeles",
       "brands": [
         {
           "name": "Findus",
           "source": "https://en.wikipedia.org/wiki/Nomad_Foods",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 1450
     },
     {
       "id": "mccormick",
       "name": "McCormick",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "Ducros",
@@ -3332,33 +3473,39 @@
           "source": "https://en.wikipedia.org/wiki/McCormick_%26_Company",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 3143
     },
     {
       "id": "gbfoods",
       "name": "GBfoods",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "Liebig",
           "source": "https://fr.wikipedia.org/wiki/Liebig_(marque)",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 594
     },
     {
       "id": "eureden",
       "name": "Eureden",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "D’aucy",
           "source": "https://fr.wikipedia.org/wiki/Groupe_D%27Aucy",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 594
     },
     {
       "id": "bigard",
       "name": "Bigard",
+      "aisle": "viande",
       "brands": [
         {
           "name": "Charal",
@@ -3370,11 +3517,13 @@
           "source": "https://fr.wikipedia.org/wiki/Bigard_(entreprise)",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 3057
     },
     {
       "id": "cofigeo",
       "name": "Cofigeo",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "William Saurin",
@@ -3391,22 +3540,26 @@
           "source": "https://fr.wikipedia.org/wiki/William_Saurin",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 477
     },
     {
       "id": "carlsberg",
       "name": "Carlsberg",
+      "aisle": "boissons",
       "brands": [
         {
           "name": "Teisseire",
           "source": "https://fr.wikipedia.org/wiki/Teisseire_(entreprise)",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 902
     },
     {
       "id": "dr-oetker",
       "name": "Dr. Oetker",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "Dr. Oetker",
@@ -3423,11 +3576,13 @@
           "source": "https://fr.wikipedia.org/wiki/Dr._Oetker",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 4640
     },
     {
       "id": "labeyrie-fine-foods",
       "name": "Labeyrie Fine Foods",
+      "aisle": "viande",
       "brands": [
         {
           "name": "Labeyrie",
@@ -3449,11 +3604,13 @@
           "source": "https://fr.wikipedia.org/wiki/Labeyrie_Fine_Foods",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 1884
     },
     {
       "id": "maisadour",
       "name": "Maïsadour",
+      "aisle": "viande",
       "brands": [
         {
           "name": "Delpeyrat",
@@ -3465,11 +3622,13 @@
           "source": "https://fr.wikipedia.org/wiki/Ma%C3%AFsadour",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 1443
     },
     {
       "id": "cooperl",
       "name": "Cooperl",
+      "aisle": "viande",
       "brands": [
         {
           "name": "Madrange",
@@ -3486,33 +3645,39 @@
           "source": "https://fr.wikipedia.org/wiki/Cooperl_Arc_Atlantique",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 657
     },
     {
       "id": "ocealia",
       "name": "Océalia",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "Menguy’s",
           "source": "https://www.lejournaldesentreprises.com/article/les-premieres-cacahuetes-origine-france-de-menguys-attendues-dans-les-rayons-debut-2026-2128979",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 250
     },
     {
       "id": "holmarcom",
       "name": "Holmarcom",
+      "aisle": "boissons",
       "brands": [
         {
           "name": "Sidi Ali",
           "source": "https://fr.wikipedia.org/wiki/Groupe_Holmarcom",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 17
     },
     {
       "id": "chancerelle",
       "name": "Chancerelle",
+      "aisle": "viande",
       "aliases": [
         "Conserverie Chancerelle",
         "Wenceslas Chancerelle"
@@ -3528,22 +3693,26 @@
           "source": "https://www.consoglobe.com/phare-eckmuhl-conserves-peche-responsable-cg",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 496
     },
     {
       "id": "borges",
       "name": "Borges",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "Tramier",
           "source": "https://www.bible-marques.fr/tramier.html",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 567
     },
     {
       "id": "deoleo",
       "name": "Deoleo",
+      "aisle": "epicerie",
       "stakes": [
         {
           "groupID": "cvc",
@@ -3558,66 +3727,78 @@
           "source": "https://en.wikipedia.org/wiki/Deoleo",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 171
     },
     {
       "id": "cristal-union",
       "name": "Cristal Union",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "Daddy",
           "source": "https://fr.wikipedia.org/wiki/Cristal_Union",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 165
     },
     {
       "id": "salins",
       "name": "Groupe Salins",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "La Baleine",
           "source": "https://fr.wikipedia.org/wiki/Salins_(entreprise)",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 132
     },
     {
       "id": "michaud",
       "name": "Famille Michaud Apiculteurs",
+      "aisle": "sucre",
       "brands": [
         {
           "name": "Lune de Miel",
           "source": "https://fr.wikipedia.org/wiki/Famille_Michaud_apiculteurs",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 141
     },
     {
       "id": "triballat-rians",
       "name": "Laiteries H. Triballat",
+      "aisle": "lait",
       "brands": [
         {
           "name": "Rians",
           "source": "https://fr.wikipedia.org/wiki/Laiteries_H._Triballat",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 299
     },
     {
       "id": "eckes-granini",
       "name": "Eckes-Granini",
+      "aisle": "boissons",
       "brands": [
         {
           "name": "Joker",
           "source": "https://www.quechoisir.org/comparatif-jus-d-orange-n423/joker-le-pur-jus-d-orange-p256736/",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 276
     },
     {
       "id": "galapagos",
       "name": "Galapagos",
+      "aisle": "sucre",
       "brands": [
         {
           "name": "Le Moulin du Pivert",
@@ -3634,22 +3815,26 @@
           "source": "https://fr.wikipedia.org/wiki/Groupe_Galapagos",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 401
     },
     {
       "id": "roullier",
       "name": "Groupe Roullier",
+      "aisle": "sucre",
       "brands": [
         {
           "name": "Ker Cadélac",
           "source": "https://fr.wikipedia.org/wiki/Ker_Cad%C3%A9lac",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 365
     },
     {
       "id": "sweet-products",
       "name": "Sweet Products",
+      "aisle": "sucre",
       "aliases": [
         "Baronie"
       ],
@@ -3659,11 +3844,13 @@
           "source": "https://en.wikipedia.org/wiki/C%C3%A9moi",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 480
     },
     {
       "id": "storck",
       "name": "Storck",
+      "aisle": "sucre",
       "brands": [
         {
           "name": "Storck",
@@ -3680,22 +3867,26 @@
           "source": "https://fr.wikipedia.org/wiki/Storck",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 708
     },
     {
       "id": "perfetti",
       "name": "Perfetti Van Melle",
+      "aisle": "sucre",
       "brands": [
         {
           "name": "Mentos",
           "source": "https://fr.wikipedia.org/wiki/Mentos",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 1571
     },
     {
       "id": "decathlon",
       "name": "Decathlon",
+      "aisle": "magasins",
       "stakes": [
         {
           "groupID": "auchan",
@@ -3710,22 +3901,26 @@
           "source": "https://fr.wikipedia.org/wiki/Decathlon_(entreprise)",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 377
     },
     {
       "id": "haribo",
       "name": "Haribo",
+      "aisle": "sucre",
       "brands": [
         {
           "name": "Haribo",
           "source": "https://fr.wikipedia.org/wiki/Haribo",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 4738
     },
     {
       "id": "mccain",
       "name": "McCain",
+      "aisle": "surgeles",
       "brands": [
         {
           "name": "McCain",
@@ -3735,33 +3930,39 @@
           "source": "https://fr.wikipedia.org/wiki/McCain_Foods",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 1196
     },
     {
       "id": "red-bull",
       "name": "Red Bull",
+      "aisle": "boissons",
       "brands": [
         {
           "name": "Red Bull",
           "source": "https://fr.wikipedia.org/wiki/Red_Bull",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 1557
     },
     {
       "id": "mutti",
       "name": "Mutti",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "Mutti",
           "source": "https://fr.wikipedia.org/wiki/Mutti_(entreprise)",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 369
     },
     {
       "id": "rana",
       "name": "Giovanni Rana",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "Giovanni Rana",
@@ -3771,77 +3972,91 @@
           "source": "https://fr.wikipedia.org/wiki/Giovanni_Rana",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 1457
     },
     {
       "id": "rummo",
       "name": "Rummo",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "Rummo",
           "source": "https://fr.wikipedia.org/wiki/Rummo",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 290
     },
     {
       "id": "de-cecco",
       "name": "De Cecco",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "De Cecco",
           "source": "https://fr.wikipedia.org/wiki/De_Cecco",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 705
     },
     {
       "id": "ricola",
       "name": "Ricola",
+      "aisle": "sucre",
       "brands": [
         {
           "name": "Ricola",
           "source": "https://fr.wikipedia.org/wiki/Ricola",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 709
     },
     {
       "id": "kikkoman",
       "name": "Kikkoman",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "Kikkoman",
           "source": "https://fr.wikipedia.org/wiki/Kikkoman",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 601
     },
     {
       "id": "oatly",
       "name": "Oatly",
+      "aisle": "bio",
       "brands": [
         {
           "name": "Oatly",
           "source": "https://fr.wikipedia.org/wiki/Oatly",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 424
     },
     {
       "id": "leroux",
       "name": "Leroux",
+      "aisle": "boissons",
       "brands": [
         {
           "name": "Leroux",
           "source": "https://fr.wikipedia.org/wiki/Leroux_(entreprise)",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 75
     },
     {
       "id": "thiriet",
       "name": "Thiriet",
+      "aisle": "magasins",
       "brands": [
         {
           "name": "Thiriet",
@@ -3851,44 +4066,52 @@
           "source": "https://fr.wikipedia.org/wiki/Maison_Thiriet_(entreprise)",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 2976
     },
     {
       "id": "biocoop",
       "name": "Biocoop",
+      "aisle": "magasins",
       "brands": [
         {
           "name": "Biocoop",
           "source": "https://fr.wikipedia.org/wiki/Biocoop",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 1142
     },
     {
       "id": "la-vie-claire",
       "name": "La Vie Claire",
+      "aisle": "magasins",
       "brands": [
         {
           "name": "La Vie Claire",
           "source": "https://fr.wikipedia.org/wiki/La_Vie_claire",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 2675
     },
     {
       "id": "sacla",
       "name": "Saclà",
+      "aisle": "epicerie",
       "brands": [
         {
           "name": "Saclà",
           "source": "https://en.wikipedia.org/wiki/Sacl%C3%A0",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 831
     },
     {
       "id": "charles-alice",
       "name": "Charles & Alice",
+      "aisle": "sucre",
       "brands": [
         {
           "name": "Charles & Alice",
@@ -3899,11 +4122,13 @@
           "source": "https://www.creditmutuel.fr/fr/alliancefederale/presse/communiques-de-presse/charles-et-alice.html",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 464
     },
     {
       "id": "carrefour",
       "name": "Carrefour",
+      "aisle": "magasins",
       "aliases": [
         "Carrefour France",
         "Groupe Carrefour"
@@ -3949,11 +4174,13 @@
           "source": "https://fr.wikipedia.org/wiki/Groupe_Carrefour",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 33086
     },
     {
       "id": "leclerc",
       "name": "E.Leclerc",
+      "aisle": "magasins",
       "aliases": [
         "Leclerc",
         "Scamark"
@@ -4003,11 +4230,13 @@
           "source": "https://www.mouvement.leclerc/sites/default/files/2022-03/DP_25%20ans_Marque%20Repe%C4%9Are_vdef_1.pdf",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 17356
     },
     {
       "id": "intermarche",
       "name": "Intermarché",
+      "aisle": "magasins",
       "aliases": [
         "Groupement Mousquetaires",
         "Les Mousquetaires",
@@ -4125,11 +4354,13 @@
           "source": "https://www.reussir.fr/lesmarches/feu-vert-au-rachat-de-st-mamet-par-agromousquetaires",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 12468
     },
     {
       "id": "cooperative-u",
       "name": "Coopérative U",
+      "aisle": "magasins",
       "aliases": [
         "Système U",
         "Super U"
@@ -4144,11 +4375,13 @@
           "source": "https://www.magasins-u.com/content/dam/ufrfront/edito/assets-u/pdf/communiqu%C3%A9s-de-presse/2024/Journee_Engagee_U_09_2024.pdf.coredownload.inline.pdf",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 12933
     },
     {
       "id": "auchan",
       "name": "Auchan",
+      "aisle": "magasins",
       "brands": [
         {
           "name": "Auchan",
@@ -4163,11 +4396,13 @@
           "source": "https://www.auchan.fr/rappel-qualite/e-rappel-qualite",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 15161
     },
     {
       "id": "plesio",
       "name": "Plesio (ex-Casino)",
+      "aisle": "magasins",
       "aliases": [
         "Plesio",
         "Groupe Casino"
@@ -4201,11 +4436,13 @@
           "source": "https://fr.wikipedia.org/wiki/Leader_Price",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 20786
     },
     {
       "id": "lidl",
       "name": "Lidl",
+      "aisle": "magasins",
       "brands": [
         {
           "name": "Alesto",
@@ -4375,11 +4612,13 @@
           "source": "https://www.bonial.fr/magazine/quelles-sont-les-differentes-marques-distributeurs-des-enseignes/",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 45888
     },
     {
       "id": "mercadona",
       "name": "Mercadona",
+      "aisle": "magasins",
       "brands": [
         {
           "name": "Hacendado",
@@ -4396,22 +4635,26 @@
           "source": "https://fr.wikipedia.org/wiki/Mercadona",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 15090
     },
     {
       "id": "francap",
       "name": "Francap",
+      "aisle": "magasins",
       "brands": [
         {
           "name": "Belle France",
           "source": "https://fr.wikipedia.org/wiki/Francap",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 2314
     },
     {
       "id": "aldi",
       "name": "Aldi",
+      "aisle": "magasins",
       "brands": [
         {
           "name": "Aldi",
@@ -4433,7 +4676,8 @@
           "source": "https://www.horizont.net/schweiz/nachrichten/auslandsgeschaeft-wie-die-eigenmarken-von-aldi-immer-enger-zusammenwachsen-217449",
           "verifiedOn": "2026-12-19"
         }
-      ]
+      ],
+      "products": 28274
     }
   ]
 }
