@@ -14,3 +14,9 @@ Les liens peuvent varier selon le pays et changer après une vente. Ce catalogue
 ## Signaler une erreur
 
 Ouvrez une « issue » en indiquant la marque, la correction et un lien vers une page qui la prouve.
+
+## Licence
+
+Catalogue sous licence [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Le texte complet est dans `LICENSE`.
+
+Vous pouvez le réutiliser, à condition de citer « Catalogue de marques, Extreeeme » avec un lien vers ce dépôt, et de partager sous la même licence toute version modifiée rendue publique. Les noms de marques appartiennent à leurs propriétaires.
