@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": 2026121901,
+  "version": 2026121902,
   "publishedOn": "2026-12-19",
   "groups": [
     {
@@ -1613,12 +1613,28 @@
         {
           "name": "Bonne Maman",
           "source": "https://fr.wikipedia.org/wiki/Andros_(entreprise)",
-          "verifiedOn": "2026-12-18"
+          "verifiedOn": "2026-12-18",
+          "stakes": [
+            {
+              "groupID": "st-michel",
+              "label": "St Michel fabrique les biscuits Bonne Maman sous licence.",
+              "source": "https://www.lequotidiendesentreprises.fr/entreprises/qui-possede/st-michel-qui-controle-le-biscuitier-francais/",
+              "verifiedOn": "2026-12-19"
+            }
+          ]
         },
         {
           "name": "Mamie Nova",
           "source": "https://fr.wikipedia.org/wiki/Andros_(entreprise)",
-          "verifiedOn": "2026-12-18"
+          "verifiedOn": "2026-12-18",
+          "stakes": [
+            {
+              "groupID": "laita",
+              "label": "Laïta est copropriétaire de cette marque.",
+              "source": "https://fr.wikipedia.org/wiki/Mamie_Nova",
+              "verifiedOn": "2026-12-19"
+            }
+          ]
         },
         {
           "name": "Pierrot Gourmand",
@@ -2703,6 +2719,12 @@
           "label": "Sodiaal détient 50 % de Régilait.",
           "source": "https://fr.wikipedia.org/wiki/Sodiaal",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "groupID": "laita",
+          "label": "Laïta est actionnaire de Régilait, avec Sodiaal.",
+          "source": "https://fr.wikipedia.org/wiki/R%C3%A9gilait",
+          "verifiedOn": "2026-12-19"
         }
       ],
       "brands": [
@@ -2733,6 +2755,337 @@
         {
           "name": "Dr Pepper",
           "source": "https://en.wikipedia.org/wiki/Keurig_Dr_Pepper",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "lea-nature",
+      "name": "Léa Nature",
+      "brands": [
+        {
+          "name": "Jardin Bio étic",
+          "aliases": [
+            "Jardin Bio"
+          ],
+          "source": "https://leanature.com/",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Ekibio",
+          "source": "https://www.ekibio.fr/",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "happyvore",
+      "name": "HappyVore",
+      "aliases": [
+        "Les Nouveaux Fermiers"
+      ],
+      "brands": [
+        {
+          "name": "HappyVore",
+          "source": "https://happyvore.com/pages/mentions-legales",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "intersnack",
+      "name": "Intersnack",
+      "brands": [
+        {
+          "name": "Vico",
+          "source": "https://www.intersnackgroup.com/brands/overview",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "st-michel",
+      "name": "St Michel",
+      "stakes": [
+        {
+          "groupID": "andros",
+          "label": "St Michel fabrique les biscuits Bonne Maman sous licence d’Andros. Les deux sociétés sont distinctes, mais liées à la même famille.",
+          "source": "https://www.lequotidiendesentreprises.fr/entreprises/qui-possede/st-michel-qui-controle-le-biscuitier-francais/",
+          "verifiedOn": "2026-12-19"
+        }
+      ],
+      "brands": [
+        {
+          "name": "St Michel",
+          "aliases": [
+            "St Michel Biscuits"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/St_Michel_Biscuits",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "pastacorp",
+      "name": "Pastacorp",
+      "brands": [
+        {
+          "name": "Lustucru",
+          "source": "https://lessentieldeleco.fr/8941-pates-riz-gnocchis-qui-controle-lustucru/",
+          "verifiedOn": "2026-12-19",
+          "stakes": [
+            {
+              "groupID": "ebro",
+              "label": "Les pâtes fraîches, les gnocchis et le riz Lustucru appartiennent à Ebro Foods.",
+              "source": "https://lessentieldeleco.fr/8941-pates-riz-gnocchis-qui-controle-lustucru/",
+              "verifiedOn": "2026-12-19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ebro",
+      "name": "Ebro Foods",
+      "brands": [
+        {
+          "name": "Lustucru Sélection",
+          "source": "https://fr.wikipedia.org/wiki/Lustucru_S%C3%A9lection",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Lustucru Riz",
+          "source": "https://lessentieldeleco.fr/8941-pates-riz-gnocchis-qui-controle-lustucru/",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "lotus-bakeries",
+      "name": "Lotus Bakeries",
+      "brands": [
+        {
+          "name": "nākd",
+          "source": "https://en.wikipedia.org/wiki/Lotus_Bakeries",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "lucien-georgelin",
+      "name": "Lucien Georgelin",
+      "brands": [
+        {
+          "name": "Lucien Georgelin",
+          "source": "https://www.lucien-georgelin.com/en/content/25-lucien-georgelin",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "laita",
+      "name": "Laïta",
+      "stakes": [
+        {
+          "groupID": "terrena",
+          "label": "La coopérative Terrena détient 31 % de Laïta.",
+          "source": "https://fr.wikipedia.org/wiki/La%C3%AFta_(entreprise)",
+          "verifiedOn": "2026-12-19"
+        }
+      ],
+      "brands": [
+        {
+          "name": "Paysan Breton",
+          "source": "https://fr.wikipedia.org/wiki/Paysan_breton_(marque)",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "fosun-sanyuan",
+      "name": "Fosun et Sanyuan",
+      "brands": [
+        {
+          "name": "St Hubert",
+          "aliases": [
+            "Saint Hubert"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/St_Hubert",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "altho",
+      "name": "Altho",
+      "brands": [
+        {
+          "name": "Brets",
+          "source": "https://fr.wikipedia.org/wiki/Altho",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "copag",
+      "name": "COPAG",
+      "brands": [
+        {
+          "name": "Jaouda",
+          "source": "https://fr.le360.ma/economie/jaouda-domine-le-classement-des-marques-locales-de-grande-consommation_U22ETEZOLVGY3FRU6T54VAYAZE/",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "rigoni",
+      "name": "Rigoni di Asiago",
+      "brands": [
+        {
+          "name": "Rigoni di Asiago",
+          "source": "https://fr.wikipedia.org/wiki/Rigoni_di_Asiago",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "funkie",
+      "name": "Funkie",
+      "brands": [
+        {
+          "name": "Funkie",
+          "source": "https://www.maddyness.com/2025/02/19/funkie-la-pate-a-tartiner-saine-soutenue-par-patrick-bruel-sur-le-plateau-de-qui-veut-etre-mon-associe/",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "dr-schar",
+      "name": "Dr. Schär",
+      "brands": [
+        {
+          "name": "Schär",
+          "source": "https://drschaer.com/uk/a/family-owned",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "sodebo",
+      "name": "Sodebo",
+      "brands": [
+        {
+          "name": "Sodebo",
+          "source": "https://fr.wikipedia.org/wiki/Sodebo",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "gullon",
+      "name": "Gullón",
+      "brands": [
+        {
+          "name": "Gullón",
+          "aliases": [
+            "Galletas Gullón",
+            "Galletas Gullón S.A."
+          ],
+          "source": "https://es.wikipedia.org/wiki/Galletas_Gull%C3%B3n",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "la-fournee-doree",
+      "name": "La Fournée Dorée",
+      "brands": [
+        {
+          "name": "La Fournée Dorée",
+          "source": "https://www.reussir.fr/lesmarches/20-ans-la-fournee-doree-met-les-bouchees-doubles",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "terrena",
+      "name": "Terrena",
+      "brands": [
+        {
+          "name": "Tipiak",
+          "source": "https://fr.wikipedia.org/wiki/Tipiak",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "post",
+      "name": "Post Holdings",
+      "brands": [
+        {
+          "name": "Weetabix",
+          "source": "https://en.wikipedia.org/wiki/Post_Holdings",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "olga",
+      "name": "Olga",
+      "aliases": [
+        "Triballat Noyal"
+      ],
+      "brands": [
+        {
+          "name": "Terres et Céréales",
+          "aliases": [
+            "Terres & Céréales",
+            "Terres Céréales",
+            "Terres et Céréales Bio",
+            "Terres & Céréales Bio"
+          ],
+          "source": "https://www.lejournaldesentreprises.com/article/triballat-rachete-cereco-92399",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "pladis",
+      "name": "Pladis",
+      "brands": [
+        {
+          "name": "McVitie’s",
+          "source": "https://fr.wikipedia.org/wiki/McVitie's",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "pagen",
+      "name": "Pågen",
+      "brands": [
+        {
+          "name": "Krisprolls",
+          "source": "https://fr.wikipedia.org/wiki/P%C3%A5gen",
+          "verifiedOn": "2026-12-19",
+          "stakes": [
+            {
+              "groupID": "ecotone",
+              "label": "Une filiale d’Ecotone distribue cette marque en France.",
+              "source": "https://fr.wikipedia.org/wiki/P%C3%A5gen",
+              "verifiedOn": "2026-12-19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sill",
+      "name": "Sill Entreprises",
+      "brands": [
+        {
+          "name": "Malo",
+          "source": "https://www.lejournaldesentreprises.com/breve/malo-entame-lannee-2026-avec-une-croissance-deux-chiffres-2141317",
           "verifiedOn": "2026-12-19"
         }
       ]
@@ -3084,6 +3437,11 @@
         {
           "name": "Bioness",
           "source": "https://de.wikipedia.org/wiki/Lidl",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Sportyfeel",
+          "source": "https://www.nocsy.fr/avis-whey-lidl/",
           "verifiedOn": "2026-12-19"
         }
       ]
