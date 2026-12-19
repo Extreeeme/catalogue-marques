@@ -3,6 +3,30 @@
   "marques_ignorees": [],
   "echeances": [
     {
+      "date": "2027-01-15",
+      "verifier": "Agrial et Terrena sont-elles réunies dans Orizera ? Si oui, fusionner les deux groupes."
+    },
+    {
+      "date": "2027-03-31",
+      "verifier": "Lactalis a-t-il racheté les Laiteries H. Triballat (Rians) ?"
+    },
+    {
+      "date": "2027-03-31",
+      "verifier": "Panzani a-t-il fusionné avec Cerealis, et CVC est-il devenu minoritaire ?"
+    },
+    {
+      "date": "2027-06-30",
+      "verifier": "Deoleo (Carapelli) a-t-il été vendu à Dcoop et Acesur ?"
+    },
+    {
+      "date": "2027-06-30",
+      "verifier": "McCormick (Ducros, Vahiné) a-t-il repris l’alimentaire d’Unilever ?"
+    },
+    {
+      "date": "2027-07-31",
+      "verifier": "Lur Berri a-t-il vendu sa part de Labeyrie Fine Foods ?"
+    },
+    {
       "date": "2027-03-31",
       "verifier": "Heudebert, Pelletier, Cracotte et Grany sont-elles toujours chez Mondelez ?"
     },
@@ -84,6 +108,56 @@
     "pladis": {"wikidata": ["Q30591896"], "articles": ["en:Pladis"]},
     "pagen": {"wikidata": ["Q3102193"], "articles": ["fr:Pågen"]},
     "sill": {"wikidata": ["Q55599661"], "articles": ["fr:Sill Entreprises"]},
+    "picard": {"wikidata": ["Q3382454"], "articles": ["fr:Picard Surgelés"]},
+    "ldc": {"wikidata": ["Q3205967"], "articles": ["fr:LDC (entreprise)"]},
+    "agrial": {"wikidata": ["Q16010178"], "articles": ["fr:Agrial"]},
+    "alma": {"wikidata": ["Q3117316"], "articles": ["fr:Groupe Alma"]},
+    "cvc": {"wikidata": ["Q1024566"], "articles": ["fr:Panzani"]},
+    "nomad-foods": {"wikidata": ["Q20652338"], "articles": ["en:Nomad Foods"]},
+    "mccormick": {"wikidata": ["Q1915049"], "articles": ["en:McCormick & Company"]},
+    "gbfoods": {"wikidata": ["Q8963375"], "articles": ["fr:Liebig (marque)"]},
+    "eureden": {"wikidata": ["Q83301559"], "articles": ["fr:Eureden"]},
+    "bigard": {"wikidata": ["Q2902387"], "articles": ["fr:Bigard (entreprise)"]},
+    "cofigeo": {"wikidata": ["Q3568929"], "articles": ["fr:William Saurin"]},
+    "carlsberg": {"wikidata": ["Q113215"], "articles": ["en:Carlsberg Group"]},
+    "dr-oetker": {"wikidata": ["Q688668"], "articles": ["fr:Dr. Oetker"]},
+    "labeyrie-fine-foods": {"wikidata": ["Q3214334"], "articles": ["fr:Labeyrie Fine Foods"]},
+    "maisadour": {"wikidata": ["Q3303409"], "articles": ["fr:Maïsadour"]},
+    "cooperl": {"wikidata": ["Q16543846"], "articles": ["fr:Cooperl Arc Atlantique"]},
+    "ocealia": {"wikidata": ["Q128235369"], "articles": []},
+    "holmarcom": {"wikidata": ["Q3139309"], "articles": ["fr:Groupe Holmarcom"]},
+    "chancerelle": {"wikidata": ["Q65320497"], "articles": []},
+    "borges": {"wikidata": ["Q5732169"], "articles": []},
+    "deoleo": {"wikidata": ["Q2523016"], "articles": ["en:Deoleo"]},
+    "cristal-union": {"wikidata": ["Q3002809"], "articles": ["fr:Cristal Union"]},
+    "salins": {"wikidata": ["Q3469811"], "articles": ["fr:Salins (entreprise)"]},
+    "michaud": {"wikidata": ["Q17493880"], "articles": ["fr:Famille Michaud apiculteurs"]},
+    "triballat-rians": {"wikidata": ["Q3216424"], "articles": ["fr:Laiteries H. Triballat"]},
+    "eckes-granini": {"wikidata": ["Q18411421"], "articles": []},
+    "galapagos": {"wikidata": ["Q126174205"], "articles": ["fr:Groupe Galapagos"]},
+    "roullier": {"wikidata": ["Q56277889"], "articles": ["fr:Ker Cadélac"]},
+    "sweet-products": {"wikidata": ["Q125588783"], "articles": ["en:Cémoi"]},
+    "storck": {"wikidata": ["Q566814"], "articles": ["en:Storck"]},
+    "perfetti": {"wikidata": ["Q612524"], "articles": ["fr:Perfetti Van Melle"]},
+    "decathlon": {"wikidata": ["Q509349"], "articles": ["fr:Decathlon (entreprise)"]},
+    "haribo": {"wikidata": ["Q169552"], "articles": ["fr:Haribo"]},
+    "mccain": {"wikidata": ["Q944414"], "articles": ["fr:McCain Foods"]},
+    "red-bull": {"wikidata": ["Q51482"], "articles": ["fr:Red Bull"]},
+    "mutti": {"wikidata": ["Q16580706"], "articles": ["fr:Mutti (entreprise)"]},
+    "rana": {"wikidata": ["Q640279"], "articles": ["fr:Giovanni Rana"]},
+    "rummo": {"wikidata": ["Q141894205"], "articles": ["fr:Rummo"]},
+    "de-cecco": {"wikidata": ["Q931123"], "articles": ["fr:De Cecco"]},
+    "ricola": {"wikidata": ["Q521499"], "articles": ["fr:Ricola"]},
+    "kikkoman": {"wikidata": ["Q1321815"], "articles": ["fr:Kikkoman"]},
+    "oatly": {"wikidata": ["Q10605824"], "articles": ["fr:Oatly"]},
+    "leroux": {"wikidata": ["Q3230255"], "articles": ["fr:Leroux (entreprise)"]},
+    "thiriet": {"wikidata": ["Q3524695"], "articles": ["fr:Maison Thiriet (entreprise)"]},
+    "biocoop": {"wikidata": ["Q2904039"], "articles": ["fr:Biocoop"]},
+    "la-vie-claire": {"wikidata": ["Q3213589"], "articles": ["fr:La Vie claire"]},
+    "sacla": {"wikidata": ["Q1494416"], "articles": ["en:Saclà"]},
+    "charles-alice": {"wikidata": ["Q112196790"], "articles": []},
+    "francap": {"wikidata": ["Q17561658"], "articles": ["fr:Francap"]},
+    "aldi": {"wikidata": ["Q125054"], "articles": ["fr:Aldi"]},
     "carrefour": {"wikidata": ["Q3117359"], "articles": ["fr:Groupe Carrefour"]},
     "leclerc": {"wikidata": ["Q1273376"], "articles": ["fr:E.Leclerc"]},
     "intermarche": {"wikidata": ["Q1820565"], "articles": ["fr:Groupement Mousquetaires"]},

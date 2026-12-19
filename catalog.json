@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": 2026121902,
+  "version": 2026121903,
   "publishedOn": "2026-12-19",
   "groups": [
     {
@@ -891,6 +891,11 @@
         {
           "name": "Duyvis",
           "source": "https://en.wikipedia.org/wiki/PepsiCo",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Aquafina",
+          "source": "https://en.wikipedia.org/wiki/Aquafina",
           "verifiedOn": "2026-12-19"
         }
       ]
@@ -2705,6 +2710,12 @@
               "label": "Les thés glacés Lipton sont vendus par une coentreprise entre PepsiCo et Unilever. Les thés chauds appartiennent à un autre groupe.",
               "source": "https://www.foodnavigator.com/Article/2026/08/20/lipton-ice-tea-to-remain-co-owned-by-unilever/",
               "verifiedOn": "2026-12-19"
+            },
+            {
+              "groupID": "cvc",
+              "label": "Les thés Lipton appartiennent à une société détenue par le fonds CVC.",
+              "source": "https://en.wikipedia.org/wiki/Lipton_Teas_and_Infusions",
+              "verifiedOn": "2026-12-19"
             }
           ]
         }
@@ -2775,6 +2786,21 @@
           "name": "Ekibio",
           "source": "https://www.ekibio.fr/",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Priméal",
+          "source": "https://www.ekibio.fr/",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Bisson",
+          "source": "https://www.ekibio.fr/",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Le Pain des Fleurs",
+          "source": "https://www.ekibio.fr/",
+          "verifiedOn": "2026-12-19"
         }
       ]
     },
@@ -2799,6 +2825,14 @@
         {
           "name": "Vico",
           "source": "https://www.intersnackgroup.com/brands/overview",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Tyrrells",
+          "aliases": [
+            "Tyrrell’s"
+          ],
+          "source": "https://en.wikipedia.org/wiki/Tyrrells_(crisps)",
           "verifiedOn": "2026-12-19"
         }
       ]
@@ -2857,6 +2891,11 @@
           "name": "Lustucru Riz",
           "source": "https://lessentieldeleco.fr/8941-pates-riz-gnocchis-qui-controle-lustucru/",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Taureau Ailé",
+          "source": "https://fr.wikipedia.org/wiki/Taureau_ail%C3%A9",
+          "verifiedOn": "2026-12-19"
         }
       ]
     },
@@ -2867,6 +2906,14 @@
         {
           "name": "nākd",
           "source": "https://en.wikipedia.org/wiki/Lotus_Bakeries",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Biscoff",
+          "aliases": [
+            "Lotus Biscoff"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Lotus_Bakeries",
           "verifiedOn": "2026-12-19"
         }
       ]
@@ -3015,6 +3062,19 @@
           "name": "Tipiak",
           "source": "https://fr.wikipedia.org/wiki/Tipiak",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Père Dodu",
+          "source": "https://fr.wikipedia.org/wiki/Terrena_(entreprise)",
+          "verifiedOn": "2026-12-19"
+        }
+      ],
+      "stakes": [
+        {
+          "groupID": "agrial",
+          "label": "Terrena et Agrial ont voté leur fusion le 18 décembre 2026. Le groupe commun, Orizera, démarre le 1er janvier 2027.",
+          "source": "https://www.reussir.fr/articles/la-fusion-de-terrena-et-agrial-confirmee-pour-devenir-orizera-la-premiere-cooperative-de",
+          "verifiedOn": "2026-12-19"
         }
       ]
     },
@@ -3046,6 +3106,26 @@
           ],
           "source": "https://www.lejournaldesentreprises.com/article/triballat-rachete-cereco-92399",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Sojasun",
+          "source": "https://fr.wikipedia.org/wiki/Olga_(entreprise)",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Sojade",
+          "source": "https://fr.wikipedia.org/wiki/Olga_(entreprise)",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Vrai",
+          "source": "https://fr.wikipedia.org/wiki/Olga_(entreprise)",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Grillon d’Or",
+          "source": "https://fr.wikipedia.org/wiki/Olga_(entreprise)",
+          "verifiedOn": "2026-12-19"
         }
       ]
     },
@@ -3056,6 +3136,11 @@
         {
           "name": "McVitie’s",
           "source": "https://fr.wikipedia.org/wiki/McVitie's",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "BN",
+          "source": "https://fr.wikipedia.org/wiki/Pladis",
           "verifiedOn": "2026-12-19"
         }
       ]
@@ -3086,6 +3171,732 @@
         {
           "name": "Malo",
           "source": "https://www.lejournaldesentreprises.com/breve/malo-entame-lannee-2026-avec-une-croissance-deux-chiffres-2141317",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Le Petit Basque",
+          "source": "https://fr.wikipedia.org/wiki/Sill_Entreprises",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Grandeur Nature",
+          "source": "https://fr.wikipedia.org/wiki/Sill_Entreprises",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "picard",
+      "name": "Picard",
+      "brands": [
+        {
+          "name": "Picard",
+          "aliases": [
+            "Picard Surgelés"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Picard_Surgel%C3%A9s",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "ldc",
+      "name": "LDC",
+      "brands": [
+        {
+          "name": "Le Gaulois",
+          "source": "https://fr.wikipedia.org/wiki/LDC_(entreprise)",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Maître CoQ",
+          "source": "https://fr.wikipedia.org/wiki/LDC_(entreprise)",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Marie",
+          "source": "https://fr.wikipedia.org/wiki/LDC_(entreprise)",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Réghalal",
+          "source": "https://fr.wikipedia.org/wiki/LDC_(entreprise)",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Pierre Martinet",
+          "source": "https://fr.wikipedia.org/wiki/LDC_(entreprise)",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "agrial",
+      "name": "Agrial",
+      "aliases": [
+        "Eurial"
+      ],
+      "stakes": [
+        {
+          "groupID": "terrena",
+          "label": "Agrial et Terrena ont voté leur fusion le 18 décembre 2026. Le groupe commun, Orizera, démarre le 1er janvier 2027.",
+          "source": "https://www.reussir.fr/articles/la-fusion-de-terrena-et-agrial-confirmee-pour-devenir-orizera-la-premiere-cooperative-de",
+          "verifiedOn": "2026-12-19"
+        }
+      ],
+      "brands": [
+        {
+          "name": "Florette",
+          "source": "https://www.agrial.com/wp-content/uploads/2026/06/cp-resultats-2025.pdf",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Soignon",
+          "source": "https://fr.wikipedia.org/wiki/Eurial",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "alma",
+      "name": "Alma",
+      "aliases": [
+        "Groupe Alma"
+      ],
+      "brands": [
+        {
+          "name": "Cristaline",
+          "source": "https://fr.wikipedia.org/wiki/Cristaline",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Saint-Yorre",
+          "source": "https://fr.wikipedia.org/wiki/Groupe_Alma",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Vichy Célestins",
+          "source": "https://fr.wikipedia.org/wiki/Groupe_Alma",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Châteldon",
+          "source": "https://fr.wikipedia.org/wiki/Groupe_Alma",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Rozana",
+          "source": "https://fr.wikipedia.org/wiki/Groupe_Alma",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Courmayeur",
+          "source": "https://fr.wikipedia.org/wiki/Groupe_Alma",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "cvc",
+      "name": "CVC Capital Partners",
+      "brands": [
+        {
+          "name": "Panzani",
+          "source": "https://fr.wikipedia.org/wiki/Panzani",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "nomad-foods",
+      "name": "Nomad Foods",
+      "brands": [
+        {
+          "name": "Findus",
+          "source": "https://en.wikipedia.org/wiki/Nomad_Foods",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "mccormick",
+      "name": "McCormick",
+      "brands": [
+        {
+          "name": "Ducros",
+          "source": "https://en.wikipedia.org/wiki/McCormick_%26_Company",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Vahiné",
+          "source": "https://en.wikipedia.org/wiki/McCormick_%26_Company",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "gbfoods",
+      "name": "GBfoods",
+      "brands": [
+        {
+          "name": "Liebig",
+          "source": "https://fr.wikipedia.org/wiki/Liebig_(marque)",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "eureden",
+      "name": "Eureden",
+      "brands": [
+        {
+          "name": "D’aucy",
+          "source": "https://fr.wikipedia.org/wiki/Groupe_D%27Aucy",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "bigard",
+      "name": "Bigard",
+      "brands": [
+        {
+          "name": "Charal",
+          "source": "https://fr.wikipedia.org/wiki/Bigard_(entreprise)",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Socopa",
+          "source": "https://fr.wikipedia.org/wiki/Bigard_(entreprise)",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "cofigeo",
+      "name": "Cofigeo",
+      "brands": [
+        {
+          "name": "William Saurin",
+          "source": "https://fr.wikipedia.org/wiki/William_Saurin",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Raynal et Roquelaure",
+          "source": "https://fr.wikipedia.org/wiki/William_Saurin",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Garbit",
+          "source": "https://fr.wikipedia.org/wiki/William_Saurin",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "carlsberg",
+      "name": "Carlsberg",
+      "brands": [
+        {
+          "name": "Teisseire",
+          "source": "https://fr.wikipedia.org/wiki/Teisseire_(entreprise)",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "dr-oetker",
+      "name": "Dr. Oetker",
+      "brands": [
+        {
+          "name": "Dr. Oetker",
+          "source": "https://fr.wikipedia.org/wiki/Dr._Oetker",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Alsa",
+          "source": "https://fr.wikipedia.org/wiki/Dr._Oetker",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Ancel",
+          "source": "https://fr.wikipedia.org/wiki/Dr._Oetker",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "labeyrie-fine-foods",
+      "name": "Labeyrie Fine Foods",
+      "brands": [
+        {
+          "name": "Labeyrie",
+          "source": "https://fr.wikipedia.org/wiki/Labeyrie_Fine_Foods",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "L’Atelier Blini",
+          "source": "https://fr.wikipedia.org/wiki/Labeyrie_Fine_Foods",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Blini",
+          "source": "https://fr.wikipedia.org/wiki/Labeyrie_Fine_Foods",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Delpierre",
+          "source": "https://fr.wikipedia.org/wiki/Labeyrie_Fine_Foods",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "maisadour",
+      "name": "Maïsadour",
+      "brands": [
+        {
+          "name": "Delpeyrat",
+          "source": "https://fr.wikipedia.org/wiki/Ma%C3%AFsadour",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Comtesse du Barry",
+          "source": "https://fr.wikipedia.org/wiki/Ma%C3%AFsadour",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "cooperl",
+      "name": "Cooperl",
+      "brands": [
+        {
+          "name": "Madrange",
+          "source": "https://fr.wikipedia.org/wiki/Cooperl_Arc_Atlantique",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Paul Prédault",
+          "source": "https://fr.wikipedia.org/wiki/Cooperl_Arc_Atlantique",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Montagne Noire",
+          "source": "https://fr.wikipedia.org/wiki/Cooperl_Arc_Atlantique",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "ocealia",
+      "name": "Océalia",
+      "brands": [
+        {
+          "name": "Menguy’s",
+          "source": "https://www.lejournaldesentreprises.com/article/les-premieres-cacahuetes-origine-france-de-menguys-attendues-dans-les-rayons-debut-2026-2128979",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "holmarcom",
+      "name": "Holmarcom",
+      "brands": [
+        {
+          "name": "Sidi Ali",
+          "source": "https://fr.wikipedia.org/wiki/Groupe_Holmarcom",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "chancerelle",
+      "name": "Chancerelle",
+      "aliases": [
+        "Conserverie Chancerelle",
+        "Wenceslas Chancerelle"
+      ],
+      "brands": [
+        {
+          "name": "Connétable",
+          "source": "https://www.bible-marques.fr/connetable.html",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Phare d’Eckmühl",
+          "source": "https://www.consoglobe.com/phare-eckmuhl-conserves-peche-responsable-cg",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "borges",
+      "name": "Borges",
+      "brands": [
+        {
+          "name": "Tramier",
+          "source": "https://www.bible-marques.fr/tramier.html",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "deoleo",
+      "name": "Deoleo",
+      "stakes": [
+        {
+          "groupID": "cvc",
+          "label": "Le fonds CVC est le premier actionnaire de Deoleo. La vente de sa part est signée, mais pas encore finalisée.",
+          "source": "https://www.thegrocer.co.uk/news/spanish-olive-oil-giant-deoleo-agrees-520m-sale-to-rival-producers/725617.article",
+          "verifiedOn": "2026-12-19"
+        }
+      ],
+      "brands": [
+        {
+          "name": "Carapelli",
+          "source": "https://en.wikipedia.org/wiki/Deoleo",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "cristal-union",
+      "name": "Cristal Union",
+      "brands": [
+        {
+          "name": "Daddy",
+          "source": "https://fr.wikipedia.org/wiki/Cristal_Union",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "salins",
+      "name": "Groupe Salins",
+      "brands": [
+        {
+          "name": "La Baleine",
+          "source": "https://fr.wikipedia.org/wiki/Salins_(entreprise)",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "michaud",
+      "name": "Famille Michaud Apiculteurs",
+      "brands": [
+        {
+          "name": "Lune de Miel",
+          "source": "https://fr.wikipedia.org/wiki/Famille_Michaud_apiculteurs",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "triballat-rians",
+      "name": "Laiteries H. Triballat",
+      "brands": [
+        {
+          "name": "Rians",
+          "source": "https://fr.wikipedia.org/wiki/Laiteries_H._Triballat",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "eckes-granini",
+      "name": "Eckes-Granini",
+      "brands": [
+        {
+          "name": "Joker",
+          "source": "https://www.quechoisir.org/comparatif-jus-d-orange-n423/joker-le-pur-jus-d-orange-p256736/",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "galapagos",
+      "name": "Galapagos",
+      "brands": [
+        {
+          "name": "Le Moulin du Pivert",
+          "source": "https://fr.wikipedia.org/wiki/Groupe_Galapagos",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Gavottes",
+          "source": "https://fr.wikipedia.org/wiki/Groupe_Galapagos",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Traou Mad",
+          "source": "https://fr.wikipedia.org/wiki/Groupe_Galapagos",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "roullier",
+      "name": "Groupe Roullier",
+      "brands": [
+        {
+          "name": "Ker Cadélac",
+          "source": "https://fr.wikipedia.org/wiki/Ker_Cad%C3%A9lac",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "sweet-products",
+      "name": "Sweet Products",
+      "aliases": [
+        "Baronie"
+      ],
+      "brands": [
+        {
+          "name": "Cémoi",
+          "source": "https://en.wikipedia.org/wiki/C%C3%A9moi",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "storck",
+      "name": "Storck",
+      "brands": [
+        {
+          "name": "Storck",
+          "source": "https://fr.wikipedia.org/wiki/Storck",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Toffifee",
+          "source": "https://fr.wikipedia.org/wiki/Storck",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Knoppers",
+          "source": "https://fr.wikipedia.org/wiki/Storck",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "perfetti",
+      "name": "Perfetti Van Melle",
+      "brands": [
+        {
+          "name": "Mentos",
+          "source": "https://fr.wikipedia.org/wiki/Mentos",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "decathlon",
+      "name": "Decathlon",
+      "stakes": [
+        {
+          "groupID": "auchan",
+          "label": "Decathlon et Auchan sont deux sociétés distinctes, contrôlées par la même famille, les Mulliez.",
+          "source": "https://fr.wikipedia.org/wiki/Decathlon_(entreprise)",
+          "verifiedOn": "2026-12-19"
+        }
+      ],
+      "brands": [
+        {
+          "name": "Decathlon",
+          "source": "https://fr.wikipedia.org/wiki/Decathlon_(entreprise)",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "haribo",
+      "name": "Haribo",
+      "brands": [
+        {
+          "name": "Haribo",
+          "source": "https://fr.wikipedia.org/wiki/Haribo",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "mccain",
+      "name": "McCain",
+      "brands": [
+        {
+          "name": "McCain",
+          "aliases": [
+            "McCain Foods"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/McCain_Foods",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "red-bull",
+      "name": "Red Bull",
+      "brands": [
+        {
+          "name": "Red Bull",
+          "source": "https://fr.wikipedia.org/wiki/Red_Bull",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "mutti",
+      "name": "Mutti",
+      "brands": [
+        {
+          "name": "Mutti",
+          "source": "https://fr.wikipedia.org/wiki/Mutti_(entreprise)",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "rana",
+      "name": "Giovanni Rana",
+      "brands": [
+        {
+          "name": "Giovanni Rana",
+          "aliases": [
+            "Rana"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Giovanni_Rana",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "rummo",
+      "name": "Rummo",
+      "brands": [
+        {
+          "name": "Rummo",
+          "source": "https://fr.wikipedia.org/wiki/Rummo",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "de-cecco",
+      "name": "De Cecco",
+      "brands": [
+        {
+          "name": "De Cecco",
+          "source": "https://fr.wikipedia.org/wiki/De_Cecco",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "ricola",
+      "name": "Ricola",
+      "brands": [
+        {
+          "name": "Ricola",
+          "source": "https://fr.wikipedia.org/wiki/Ricola",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "kikkoman",
+      "name": "Kikkoman",
+      "brands": [
+        {
+          "name": "Kikkoman",
+          "source": "https://fr.wikipedia.org/wiki/Kikkoman",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "oatly",
+      "name": "Oatly",
+      "brands": [
+        {
+          "name": "Oatly",
+          "source": "https://fr.wikipedia.org/wiki/Oatly",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "leroux",
+      "name": "Leroux",
+      "brands": [
+        {
+          "name": "Leroux",
+          "source": "https://fr.wikipedia.org/wiki/Leroux_(entreprise)",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "thiriet",
+      "name": "Thiriet",
+      "brands": [
+        {
+          "name": "Thiriet",
+          "aliases": [
+            "Maison Thiriet"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Maison_Thiriet_(entreprise)",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "biocoop",
+      "name": "Biocoop",
+      "brands": [
+        {
+          "name": "Biocoop",
+          "source": "https://fr.wikipedia.org/wiki/Biocoop",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "la-vie-claire",
+      "name": "La Vie Claire",
+      "brands": [
+        {
+          "name": "La Vie Claire",
+          "source": "https://fr.wikipedia.org/wiki/La_Vie_claire",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "sacla",
+      "name": "Saclà",
+      "brands": [
+        {
+          "name": "Saclà",
+          "source": "https://en.wikipedia.org/wiki/Sacl%C3%A0",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "charles-alice",
+      "name": "Charles & Alice",
+      "brands": [
+        {
+          "name": "Charles & Alice",
+          "aliases": [
+            "Charles et Alice",
+            "Charles Alice"
+          ],
+          "source": "https://www.creditmutuel.fr/fr/alliancefederale/presse/communiques-de-presse/charles-et-alice.html",
           "verifiedOn": "2026-12-19"
         }
       ]
@@ -3186,6 +3997,11 @@
           "name": "L’Origine du goût",
           "source": "https://fr.wikipedia.org/wiki/E.Leclerc",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Délisse",
+          "source": "https://www.mouvement.leclerc/sites/default/files/2022-03/DP_25%20ans_Marque%20Repe%C4%9Are_vdef_1.pdf",
+          "verifiedOn": "2026-12-19"
         }
       ]
     },
@@ -3267,6 +4083,47 @@
           "name": "Apta",
           "source": "https://en.wikipedia.org/wiki/Intermarch%C3%A9",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Bouton d’Or",
+          "source": "https://www.allodocteurs.fr/rappel-produit-ne-consommez-pas-ce-curcuma-moulu-47015.html",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Itinéraire des Saveurs",
+          "source": "https://info.fr/rappel-jambon-sec-italien-itineraire-saveurs-contamine-listeria/",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Itinéraires de nos Régions",
+          "aliases": [
+            "Itinéraire de nos Régions"
+          ],
+          "source": "https://labomaison.com/cuisine/rappel-ravioles-chevre-intermarche-itineraires-de-nos-regions-listeria/",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Odyssée",
+          "source": "https://www.mousquetaires.com/wp-content/uploads/2018/12/18-02-15-communique-de-presse-nutri-score.pdf",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Netto",
+          "source": "https://fr.wikipedia.org/wiki/Groupement_Mousquetaires",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Ivoria",
+          "source": "https://world.openfoodfacts.org/product/3250391737284/chocolat-noir-bio-70-ivoria",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "St Mamet",
+          "aliases": [
+            "Saint Mamet"
+          ],
+          "source": "https://www.reussir.fr/lesmarches/feu-vert-au-rachat-de-st-mamet-par-agromousquetaires",
+          "verifiedOn": "2026-12-19"
         }
       ]
     },
@@ -3296,6 +4153,14 @@
         {
           "name": "Auchan",
           "source": "https://fr.wikipedia.org/wiki/Auchan",
+          "verifiedOn": "2026-12-19",
+          "aliases": [
+            "Auchan Bio"
+          ]
+        },
+        {
+          "name": "Pouce",
+          "source": "https://www.auchan.fr/rappel-qualite/e-rappel-qualite",
           "verifiedOn": "2026-12-19"
         }
       ]
@@ -3316,7 +4181,10 @@
         {
           "name": "Monoprix",
           "source": "https://fr.wikipedia.org/wiki/Plesio_(entreprise)",
-          "verifiedOn": "2026-12-19"
+          "verifiedOn": "2026-12-19",
+          "aliases": [
+            "Monoprix Bio"
+          ]
         },
         {
           "name": "Franprix",
@@ -3326,6 +4194,11 @@
         {
           "name": "Naturalia",
           "source": "https://fr.wikipedia.org/wiki/Plesio_(entreprise)",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Leader Price",
+          "source": "https://fr.wikipedia.org/wiki/Leader_Price",
           "verifiedOn": "2026-12-19"
         }
       ]
@@ -3443,6 +4316,64 @@
           "name": "Sportyfeel",
           "source": "https://www.nocsy.fr/avis-whey-lidl/",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Freshona",
+          "source": "https://www.kaufda.de/insights/die-eigenmarken-aller-supermaerkte-discounter-in-einer-liste/",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Baresa",
+          "source": "https://www.kaufda.de/insights/die-eigenmarken-aller-supermaerkte-discounter-in-einer-liste/",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Nixe",
+          "source": "https://www.kaufda.de/insights/die-eigenmarken-aller-supermaerkte-discounter-in-einer-liste/",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Snack Day",
+          "source": "https://www.kaufda.de/insights/die-eigenmarken-aller-supermaerkte-discounter-in-einer-liste/",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Combino",
+          "source": "https://www.quechoisir.org/comparatif-pates-fusilli-n173886/combino-lidl-tradizionale-fusilli-al-bronzo-p287694/",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Kania",
+          "source": "https://www.quechoisir.org/comparatif-ketchups-n177510/kania-lidl-tomato-ketchup-allege-p292522/",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Italiamo",
+          "source": "https://www.esmmagazine.com/private-label/lidl-italia-strenghtens-italiamo-product-line-16328",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Saint Alby",
+          "source": "https://www.allodocteurs.fr/salmonelles-ne-consommez-pas-ce-blanc-de-poulet-45900.html",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Toque du Chef",
+          "source": "https://www.economiematin.fr/rappel-tortillas-lidl-toque-du-chef-botulisme",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Saveurs de nos Régions",
+          "source": "https://www.bonial.fr/magazine/quelles-sont-les-differentes-marques-distributeurs-des-enseignes/",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Chênes d’argent",
+          "aliases": [
+            "Chêne d’argent"
+          ],
+          "source": "https://www.bonial.fr/magazine/quelles-sont-les-differentes-marques-distributeurs-des-enseignes/",
+          "verifiedOn": "2026-12-19"
         }
       ]
     },
@@ -3463,6 +4394,43 @@
         {
           "name": "Bosque Verde",
           "source": "https://fr.wikipedia.org/wiki/Mercadona",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "francap",
+      "name": "Francap",
+      "brands": [
+        {
+          "name": "Belle France",
+          "source": "https://fr.wikipedia.org/wiki/Francap",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "aldi",
+      "name": "Aldi",
+      "brands": [
+        {
+          "name": "Aldi",
+          "source": "https://fr.wikipedia.org/wiki/Aldi",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Trader Joe’s",
+          "source": "https://en.wikipedia.org/wiki/Trader_Joe%27s",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Milsani",
+          "source": "https://www.kaufda.de/insights/die-eigenmarken-aller-supermaerkte-discounter-in-einer-liste/",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Golden Bridge",
+          "source": "https://www.horizont.net/schweiz/nachrichten/auslandsgeschaeft-wie-die-eigenmarken-von-aldi-immer-enger-zusammenwachsen-217449",
           "verifiedOn": "2026-12-19"
         }
       ]
