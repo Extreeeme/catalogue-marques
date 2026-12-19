@@ -15,6 +15,10 @@ Les liens peuvent varier selon le pays et changer après une vente. Ce catalogue
 
 Ouvrez une « issue » en indiquant la marque, la correction et un lien vers une page qui la prouve.
 
+## Robot hebdomadaire
+
+Chaque lundi, `robot/robot.py` compare le catalogue à Wikipédia, Wikidata et Open Food Facts. S'il trouve du nouveau, il ouvre une « issue » avec des pistes à vérifier. Il ne modifie jamais le catalogue : chaque changement est relu par une personne.
+
 ## Licence
 
 Catalogue sous licence [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Le texte complet est dans `LICENSE`.

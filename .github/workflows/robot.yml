@@ -1,0 +1,27 @@
+name: Robot hebdomadaire
+
+on:
+  schedule:
+    - cron: "17 5 * * 1" # Le lundi vers 6 h ou 7 h en France.
+  workflow_dispatch: # Bouton « Run workflow » pour le lancer à la main.
+
+permissions:
+  contents: read # Le robot ne peut pas modifier le catalogue.
+  issues: write
+
+concurrency:
+  group: robot
+
+jobs:
+  robot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 robot/test_robot.py
+      - run: python3 robot/robot.py --publier
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}

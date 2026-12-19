@@ -1,0 +1,72 @@
+{
+  "contact": "",
+  "marques_ignorees": [],
+  "echeances": [
+    {
+      "date": "2027-03-31",
+      "verifier": "Heudebert, Pelletier, Cracotte et Grany sont-elles toujours chez Mondelez ?"
+    },
+    {
+      "date": "2027-06-30",
+      "verifier": "Les eaux de Nestlé appartiennent-elles toujours entièrement à Nestlé ?"
+    },
+    {
+      "date": "2027-06-30",
+      "verifier": "Amora, Maille et Knorr sont-elles toujours chez Unilever ?"
+    },
+    {
+      "date": "2027-06-30",
+      "verifier": "Unilever détient-il toujours une part de Magnum Ice Cream ?"
+    }
+  ],
+  "groupes": {
+    "nestle": {"wikidata": ["Q160746"], "articles": ["fr:Nestlé"]},
+    "ferrero": {"wikidata": ["Q269792"], "articles": ["fr:Ferrero"]},
+    "lactalis": {"wikidata": ["Q1799825"], "articles": ["fr:Lactalis"]},
+    "coca-cola": {"wikidata": ["Q3295867"], "articles": ["fr:The Coca-Cola Company"]},
+    "danone": {"wikidata": ["Q329426"], "articles": ["fr:Danone"]},
+    "pepsico": {"wikidata": ["Q334800"], "articles": ["fr:PepsiCo"]},
+    "mondelez": {"wikidata": ["Q12857502"], "articles": ["fr:Mondelez International"]},
+    "mars": {"wikidata": ["Q695087"], "articles": ["fr:Mars (entreprise)"]},
+    "unilever": {"wikidata": ["Q157062"], "articles": ["fr:Unilever"]},
+    "savencia": {"wikidata": ["Q142246158"], "articles": ["fr:Savencia Fromage & Dairy"]},
+    "bel": {"wikidata": ["Q491034"], "articles": ["fr:Bel (entreprise)"]},
+    "sodiaal": {"wikidata": ["Q3488775"], "articles": ["fr:Sodiaal"]},
+    "andros": {"wikidata": ["Q2846959"], "articles": ["fr:Andros (entreprise)"]},
+    "barilla": {"wikidata": ["Q762787"], "articles": ["fr:Barilla"]},
+    "kraft-heinz": {"wikidata": ["Q19681433"], "articles": ["fr:Kraft Heinz"]},
+    "general-mills": {"wikidata": ["Q629998"], "articles": ["fr:General Mills"]},
+    "ecotone": {"wikidata": ["Q2246923"], "articles": ["fr:Ecotone (entreprise)"]},
+    "nutrition-sante": {"wikidata": [], "articles": []},
+    "suntory": {"wikidata": ["Q1345267"], "articles": ["fr:Suntory"]},
+    "avril": {"wikidata": ["Q17639386"], "articles": ["fr:Avril (entreprise)"]},
+    "bonduelle": {"wikidata": ["Q892279"], "articles": ["fr:Bonduelle"]},
+    "abf": {"wikidata": ["Q117059"], "articles": ["fr:Associated British Foods"]},
+    "lindt": {"wikidata": ["Q152822"], "articles": ["fr:Lindt & Sprüngli"]},
+    "thai-union": {"wikidata": ["Q7709167"], "articles": ["en:Thai Union Group"]},
+    "limagrain": {"wikidata": ["Q1143155"], "articles": ["fr:Limagrain"]},
+    "bolton": {"wikidata": ["Q3641919"], "articles": ["en:Bolton Group"]},
+    "fleury-michon": {"wikidata": ["Q3073639"], "articles": ["fr:Fleury Michon"]},
+    "pasquier": {"wikidata": ["Q2925601"], "articles": ["fr:Brioche Pasquier"]},
+    "norac": {"wikidata": [], "articles": []},
+    "ethiquable": {"wikidata": ["Q3059294"], "articles": ["fr:Ethiquable"]},
+    "froneri": {"wikidata": ["Q7273233"], "articles": ["fr:Froneri"]},
+    "starbucks": {"wikidata": ["Q37158"], "articles": ["fr:Starbucks"]},
+    "loreal": {"wikidata": ["Q156077"], "articles": ["fr:L'Oréal"]},
+    "casa-tarradellas": {"wikidata": ["Q8341680"], "articles": ["es:Casa Tarradellas"]},
+    "magnum": {"wikidata": ["Q136341037"], "articles": ["en:The Magnum Ice Cream Company"]},
+    "tropicana": {"wikidata": ["Q1846049"], "articles": ["en:Tropicana Brands Group"]},
+    "monster": {"wikidata": ["Q1945295"], "articles": ["en:Monster Beverage"]},
+    "lipton": {"wikidata": ["Q874407"], "articles": ["en:Lipton"]},
+    "regilait": {"wikidata": ["Q3455005"], "articles": ["fr:Régilait"]},
+    "keurig-dr-pepper": {"wikidata": ["Q3116111"], "articles": ["en:Keurig Dr Pepper"]},
+    "carrefour": {"wikidata": ["Q3117359"], "articles": ["fr:Groupe Carrefour"]},
+    "leclerc": {"wikidata": ["Q1273376"], "articles": ["fr:E.Leclerc"]},
+    "intermarche": {"wikidata": ["Q1820565"], "articles": ["fr:Groupement Mousquetaires"]},
+    "cooperative-u": {"wikidata": ["Q2529029"], "articles": ["fr:Coopérative U"]},
+    "auchan": {"wikidata": ["Q758603"], "articles": ["fr:Auchan"]},
+    "plesio": {"wikidata": ["Q2670967"], "articles": ["fr:Plesio (entreprise)"]},
+    "lidl": {"wikidata": ["Q151954"], "articles": ["fr:Lidl"]},
+    "mercadona": {"wikidata": ["Q377705"], "articles": ["fr:Mercadona"]}
+  }
+}
