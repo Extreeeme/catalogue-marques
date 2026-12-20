@@ -57,8 +57,9 @@ class RobotTests(unittest.TestCase):
         self.assertEqual((count, [i.key for i in items]), (4, ["Q2:QB"]))
 
     def test_source_qui_ne_cite_plus_la_marque(self):
-        catalog = {"groups": [{"id": "a", "name": "A", "brands": [brand("Présente"), brand("Partie")]}]}
-        page = {"title": "X", "revisions": [{"slots": {"main": {"content": "Marque : présente."}}}]}
+        catalog = {"groups": [{"id": "a", "name": "A", "brands": [brand("Présente"), brand("Partie"),
+                                                           brand("Vente (papier)", nonFoodNames=["Vente"])]}]}
+        page = {"title": "X", "revisions": [{"slots": {"main": {"content": "Marques : présente, vente."}}}]}
         with mock.patch.object(robot, "pages", return_value={"X": page}):
             [item] = robot.check_wikipedia_sources(catalog)
         self.assertTrue(item.text.endswith("qui ne cite plus : Partie"))

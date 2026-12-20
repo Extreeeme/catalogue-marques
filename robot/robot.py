@@ -294,7 +294,7 @@ def suggest_groups(missing, catalog, groups, wikidata):
 
 def missing_from(text, brands):
     folded = key(text)
-    return [(g, b) for g, b in brands if not any(key(n) in folded for n in [b["name"], *b.get("aliases", [])])]
+    return [(g, b) for g, b in brands if not any(key(n) in folded for n in [b["name"], *b.get("aliases", []), *b.get("nonFoodNames", [])])]
 
 
 def page_item(url, reason, uses):

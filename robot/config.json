@@ -57,6 +57,10 @@
     {
       "date": "2027-03-31",
       "verifier": "Isla Délice appartient-elle bien à A&M Capital Europe ? À ajouter ensuite."
+    },
+    {
+      "date": "2027-06-30",
+      "verifier": "Essity a-t-il vendu son activité papier (Lotus, Okay) ?"
     }
   ],
   "groupes": {
@@ -239,6 +243,29 @@
     "ikea": {"wikidata": ["Q54078"], "articles": ["fr:Ikea"]},
     "gastromer": {"wikidata": [], "articles": []},
     "phoceenne": {"wikidata": [], "articles": []},
-    "rochefontaine": {"wikidata": [], "articles": []}
+    "rochefontaine": {"wikidata": [], "articles": []},
+    "procter-gamble": {"wikidata": ["Q212405"], "articles": ["fr:Procter & Gamble"]},
+    "henkel": {"wikidata": ["Q276507"], "articles": ["fr:Henkel"]},
+    "reckitt": {"wikidata": ["Q1190881"], "articles": ["fr:Reckitt"]},
+    "vestacy": {"wikidata": [], "articles": []},
+    "essity": {"wikidata": ["Q30938280"], "articles": ["fr:Essity"]},
+    "sofidel": {"wikidata": ["Q16677354"], "articles": ["fr:Sofidel"]},
+    "arbex": {"wikidata": [], "articles": []},
+    "sc-johnson": {"wikidata": [], "articles": []},
+    "ac-marca": {"wikidata": [], "articles": []},
+    "werner-mertz": {"wikidata": ["Q872833"], "articles": ["fr:Werner & Mertz"]},
+    "altair": {"wikidata": [], "articles": []},
+    "haleon": {"wikidata": ["Q112860932"], "articles": ["fr:Haleon"]},
+    "pierre-fabre": {"wikidata": ["Q626597"], "articles": ["fr:Laboratoires Pierre Fabre"]},
+    "expanscience": {"wikidata": ["Q288396"], "articles": ["fr:Laboratoires Expanscience"]},
+    "rocher": {"wikidata": ["Q28496595"], "articles": ["fr:Groupe Rocher"]},
+    "nuxe": {"wikidata": ["Q11794237"], "articles": ["fr:Nuxe"]},
+    "naos": {"wikidata": [], "articles": []},
+    "weleda": {"wikidata": ["Q687934"], "articles": ["fr:Weleda"]},
+    "loccitane": {"wikidata": ["Q1880676"], "articles": ["fr:L'Occitane en Provence"]},
+    "sarbec": {"wikidata": [], "articles": []},
+    "naturopera": {"wikidata": [], "articles": []},
+    "clarins": {"wikidata": ["Q2975619"], "articles": ["fr:Clarins"]},
+    "renova": {"wikidata": ["Q1129700"], "articles": ["fr:Renova (entreprise)"]}
   }
 }

@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": 2026122001,
+  "version": 2026122002,
   "publishedOn": "2026-12-20",
   "groups": [
     {
@@ -208,6 +208,10 @@
       "id": "ferrero",
       "name": "Ferrero",
       "aisle": "sucre",
+      "aliases": [
+        "Carambar & Co",
+        "Ferrero France"
+      ],
       "brands": [
         {
           "name": "Nutella",
@@ -335,10 +339,6 @@
           ]
         }
       ],
-      "aliases": [
-        "Carambar & Co",
-        "Ferrero France"
-      ],
       "products": 6245
     },
     {
@@ -358,11 +358,11 @@
         },
         {
           "name": "Galbani",
-          "source": "https://fr.wikipedia.org/wiki/Galbani",
-          "verifiedOn": "2026-12-18",
           "aliases": [
             "Egidio Galbani Srl"
-          ]
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Galbani",
+          "verifiedOn": "2026-12-18"
         },
         {
           "name": "Leerdammer",
@@ -682,11 +682,11 @@
         },
         {
           "name": "HiPRO",
-          "source": "https://www.danone.com/fr/fr/marques.html",
-          "verifiedOn": "2026-12-18",
           "aliases": [
             "YoPRO"
-          ]
+          ],
+          "source": "https://www.danone.com/fr/fr/marques.html",
+          "verifiedOn": "2026-12-18"
         },
         {
           "name": "Danacol",
@@ -1274,6 +1274,7 @@
       "id": "unilever",
       "name": "Unilever",
       "aisle": "geants",
+      "nonFood": true,
       "brands": [
         {
           "name": "Amora",
@@ -1307,36 +1308,137 @@
         },
         {
           "name": "Signal",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Unilever",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Rexona",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Unilever",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Timotei",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Unilever",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Cif",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Unilever",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Domestos",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Unilever",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Cajoline",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Unilever",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Skip (lessive)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Skip"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Unilever",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Omo (lessive)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Omo"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Unilever",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Persil (lessive)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Persil"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Unilever",
+          "verifiedOn": "2026-12-20",
+          "stakes": [
+            {
+              "groupID": "henkel",
+              "label": "Henkel possède Persil dans d’autres pays, comme l’Allemagne.",
+              "source": "https://en.wikipedia.org/wiki/Persil",
+              "verifiedOn": "2026-12-20"
+            }
+          ]
+        },
+        {
+          "name": "Sun (lave-vaisselle)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Sun"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Unilever",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Axe",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Unilever",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Brut (hygiène)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Brut"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Unilever",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Williams (rasage)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Williams"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Unilever",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Monsavon",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Unilever",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Love Beauty and Planet",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Unilever",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Fluocaril",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Unilever",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Dove (hygiène)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Dove"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Unilever",
+          "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 10900
+      "products": 13582
     },
     {
       "id": "savencia",
@@ -1562,11 +1664,11 @@
       "brands": [
         {
           "name": "Yoplait",
-          "source": "https://sodiaal.coop/marques-de-respect-de-retour-sur-vos-ecrans/",
-          "verifiedOn": "2026-12-18",
           "aliases": [
             "Yoplait Skyr"
-          ]
+          ],
+          "source": "https://sodiaal.coop/marques-de-respect-de-retour-sur-vos-ecrans/",
+          "verifiedOn": "2026-12-18"
         },
         {
           "name": "Candia",
@@ -1639,15 +1741,18 @@
       "id": "andros",
       "name": "Andros",
       "aisle": "sucre",
+      "aliases": [
+        "Novandie"
+      ],
       "brands": [
         {
           "name": "Andros",
-          "source": "https://fr.wikipedia.org/wiki/Andros_(entreprise)",
-          "verifiedOn": "2026-12-18",
           "aliases": [
             "Andros Gourmand & Végétal",
             "Gourmand & Végétal"
-          ]
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Andros_(entreprise)",
+          "verifiedOn": "2026-12-18"
         },
         {
           "name": "Bonne Maman",
@@ -1680,9 +1785,6 @@
           "source": "https://fr.wikipedia.org/wiki/Pierrot_Gourmand",
           "verifiedOn": "2026-12-18"
         }
-      ],
-      "aliases": [
-        "Novandie"
       ],
       "products": 3545
     },
@@ -2353,6 +2455,7 @@
       "id": "bolton",
       "name": "Bolton",
       "aisle": "viande",
+      "nonFood": true,
       "brands": [
         {
           "name": "Saupiquet",
@@ -2383,9 +2486,24 @@
           "name": "Wild Planet",
           "source": "https://en.wikipedia.org/wiki/Bolton_Group",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Carolin",
+          "nonFood": true,
+          "source": "https://carolin.fr/mentions-legales/",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Rogé Cavaillès",
+          "aliases": [
+            "Cavaillès"
+          ],
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Rog%C3%A9_Cavaill%C3%A8s",
+          "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 1376
+      "products": 1419
     },
     {
       "id": "fleury-michon",
@@ -2549,6 +2667,7 @@
       "id": "loreal",
       "name": "L’Oréal",
       "aisle": "geants",
+      "nonFood": true,
       "stakes": [
         {
           "groupID": "nestle",
@@ -2560,71 +2679,85 @@
       "brands": [
         {
           "name": "L’Oréal Paris",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/L%27Or%C3%A9al",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Garnier",
+          "nonFood": true,
           "source": "https://en.wikipedia.org/wiki/Garnier",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Mixa",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Mixa",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "CeraVe",
+          "nonFood": true,
           "source": "https://en.wikipedia.org/wiki/CeraVe",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "La Roche-Posay",
+          "nonFood": true,
           "source": "https://en.wikipedia.org/wiki/La_Roche-Posay",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Lancôme",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/L'Or%C3%A9al",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Maybelline",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/L'Or%C3%A9al",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Biotherm",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/L'Or%C3%A9al",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Kérastase",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/L'Or%C3%A9al",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Cadum",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/L'Or%C3%A9al",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Dop",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/L'Or%C3%A9al",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Narta",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/L'Or%C3%A9al",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Ushuaïa",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/L'Or%C3%A9al",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Mennen",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/L'Or%C3%A9al",
           "verifiedOn": "2026-12-19"
         },
@@ -2633,16 +2766,28 @@
           "aliases": [
             "Elseve"
           ],
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/L'Or%C3%A9al",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "SkinCeuticals",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/L'Or%C3%A9al",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Vichy (cosmétique)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Vichy",
+            "Laboratoires Vichy"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Vichy_(marque)",
+          "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 1114
+      "products": 3263
     },
     {
       "id": "casa-tarradellas",
@@ -2878,6 +3023,10 @@
       "id": "keurig-dr-pepper",
       "name": "Keurig Dr Pepper",
       "aisle": "boissons",
+      "aliases": [
+        "Jacobs Douwe Egberts",
+        "JDE Peet’s"
+      ],
       "stakes": [
         {
           "groupID": "suntory",
@@ -2930,16 +3079,13 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 1182,
-      "aliases": [
-        "Jacobs Douwe Egberts",
-        "JDE Peet’s"
-      ]
+      "products": 1182
     },
     {
       "id": "lea-nature",
       "name": "Léa Nature",
       "aisle": "bio",
+      "nonFood": true,
       "brands": [
         {
           "name": "Jardin Bio étic",
@@ -2951,6 +3097,7 @@
         },
         {
           "name": "Ekibio",
+          "nonFood": true,
           "source": "https://www.ekibio.fr/",
           "verifiedOn": "2026-12-19"
         },
@@ -2980,7 +3127,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 3261
+      "products": 3318
     },
     {
       "id": "happyvore",
@@ -3275,6 +3422,14 @@
       "id": "terrena",
       "name": "Terrena",
       "aisle": "viande",
+      "stakes": [
+        {
+          "groupID": "agrial",
+          "label": "Terrena et Agrial ont voté leur fusion le 18 décembre 2026. Le groupe commun, Orizera, démarre le 1er janvier 2027.",
+          "source": "https://www.reussir.fr/articles/la-fusion-de-terrena-et-agrial-confirmee-pour-devenir-orizera-la-premiere-cooperative-de",
+          "verifiedOn": "2026-12-19"
+        }
+      ],
       "brands": [
         {
           "name": "Tipiak",
@@ -3284,14 +3439,6 @@
         {
           "name": "Père Dodu",
           "source": "https://fr.wikipedia.org/wiki/Terrena_(entreprise)",
-          "verifiedOn": "2026-12-19"
-        }
-      ],
-      "stakes": [
-        {
-          "groupID": "agrial",
-          "label": "Terrena et Agrial ont voté leur fusion le 18 décembre 2026. Le groupe commun, Orizera, démarre le 1er janvier 2027.",
-          "source": "https://www.reussir.fr/articles/la-fusion-de-terrena-et-agrial-confirmee-pour-devenir-orizera-la-premiere-cooperative-de",
           "verifiedOn": "2026-12-19"
         }
       ],
@@ -4040,6 +4187,7 @@
       "id": "decathlon",
       "name": "Decathlon",
       "aisle": "magasins",
+      "nonFood": true,
       "stakes": [
         {
           "groupID": "auchan",
@@ -4051,11 +4199,12 @@
       "brands": [
         {
           "name": "Decathlon",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Decathlon_(entreprise)",
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 377
+      "products": 407
     },
     {
       "id": "haribo",
@@ -4226,27 +4375,31 @@
       "id": "biocoop",
       "name": "Biocoop",
       "aisle": "magasins",
+      "nonFood": true,
       "brands": [
         {
           "name": "Biocoop",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Biocoop",
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 1142
+      "products": 1144
     },
     {
       "id": "la-vie-claire",
       "name": "La Vie Claire",
       "aisle": "magasins",
+      "nonFood": true,
       "brands": [
         {
           "name": "La Vie Claire",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/La_Vie_claire",
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 2675
+      "products": 2689
     },
     {
       "id": "sacla",
@@ -4286,6 +4439,7 @@
         "Carrefour France",
         "Groupe Carrefour"
       ],
+      "nonFood": true,
       "brands": [
         {
           "name": "Carrefour",
@@ -4294,16 +4448,19 @@
             "Carrefour Original",
             "Carrefour Sélection"
           ],
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Carrefour_(enseigne)",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Carrefour Bio",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Carrefour_(enseigne)",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Simpl",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Carrefour_(enseigne)",
           "verifiedOn": "2026-12-19"
         },
@@ -4328,7 +4485,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 33086
+      "products": 33538
     },
     {
       "id": "leclerc",
@@ -4338,12 +4495,14 @@
         "Leclerc",
         "Scamark"
       ],
+      "nonFood": true,
       "brands": [
         {
           "name": "Marque Repère",
           "aliases": [
             "Délisse Marque Repère"
           ],
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Marque_Rep%C3%A8re",
           "verifiedOn": "2026-12-19"
         },
@@ -4352,11 +4511,13 @@
           "aliases": [
             "Leclerc Bio Village"
           ],
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/E.Leclerc",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Éco+",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/E.Leclerc",
           "verifiedOn": "2026-12-19"
         },
@@ -4384,7 +4545,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 17356
+      "products": 17459
     },
     {
       "id": "intermarche",
@@ -4395,6 +4556,7 @@
         "Les Mousquetaires",
         "Agromousquetaires"
       ],
+      "nonFood": true,
       "brands": [
         {
           "name": "Pâturages",
@@ -4418,6 +4580,7 @@
         },
         {
           "name": "Top Budget",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Intermarch%C3%A9",
           "verifiedOn": "2026-12-19"
         },
@@ -4438,6 +4601,7 @@
         },
         {
           "name": "Pommette",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Intermarch%C3%A9",
           "verifiedOn": "2026-12-19"
         },
@@ -4463,6 +4627,7 @@
         },
         {
           "name": "Apta",
+          "nonFood": true,
           "source": "https://en.wikipedia.org/wiki/Intermarch%C3%A9",
           "verifiedOn": "2026-12-19"
         },
@@ -4506,9 +4671,15 @@
           ],
           "source": "https://www.reussir.fr/lesmarches/feu-vert-au-rachat-de-st-mamet-par-agromousquetaires",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Labell",
+          "nonFood": true,
+          "source": "https://www.quechoisir.org/comparatif-ingredients-indesirables-n941/liste/labell-une-marque-intermarche-bi372264/",
+          "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 12468
+      "products": 12845
     },
     {
       "id": "cooperative-u",
@@ -4518,6 +4689,7 @@
         "Système U",
         "Super U"
       ],
+      "nonFood": true,
       "brands": [
         {
           "name": "U",
@@ -4525,37 +4697,57 @@
             "U Bio",
             "Produits U"
           ],
+          "nonFood": true,
           "source": "https://www.magasins-u.com/content/dam/ufrfront/edito/assets-u/pdf/communiqu%C3%A9s-de-presse/2024/Journee_Engagee_U_09_2024.pdf.coredownload.inline.pdf",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Prix Mini",
+          "nonFood": true,
           "source": "https://lavienne.ufcquechoisir.fr/wp-content/uploads/sites/92/2023/01/Hard-discount-3-oct-2022.pdf",
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 13256
+      "products": 13367
     },
     {
       "id": "auchan",
       "name": "Auchan",
       "aisle": "magasins",
+      "nonFood": true,
       "brands": [
         {
           "name": "Auchan",
-          "source": "https://fr.wikipedia.org/wiki/Auchan",
-          "verifiedOn": "2026-12-19",
           "aliases": [
             "Auchan Bio"
-          ]
+          ],
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Auchan",
+          "verifiedOn": "2026-12-19"
         },
         {
           "name": "Pouce",
+          "nonFood": true,
           "source": "https://www.auchan.fr/rappel-qualite/e-rappel-qualite",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Cosmia",
+          "aliases": [
+            "Cosmia Bio"
+          ],
+          "nonFood": true,
+          "source": "https://ac-franchise.com/article/auchan-lance-cosmia-bio-sa-marque-dhygiene-et-de-beaute-100-bio",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Auchan Baby",
+          "nonFood": true,
+          "source": "https://www.auchan.fr/auchan-baby-bio-eau-nettoyante-micellaire-bio-visage-et-corps-pour-bebe/pr-C1185237",
+          "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 15161
+      "products": 17043
     },
     {
       "id": "plesio",
@@ -4565,42 +4757,49 @@
         "Plesio",
         "Groupe Casino"
       ],
+      "nonFood": true,
       "brands": [
         {
           "name": "Casino",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Plesio_(entreprise)",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Monoprix",
-          "source": "https://fr.wikipedia.org/wiki/Plesio_(entreprise)",
-          "verifiedOn": "2026-12-19",
           "aliases": [
             "Monoprix Bio"
-          ]
+          ],
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Plesio_(entreprise)",
+          "verifiedOn": "2026-12-19"
         },
         {
           "name": "Franprix",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Plesio_(entreprise)",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Naturalia",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Plesio_(entreprise)",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Leader Price",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Leader_Price",
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 20786
+      "products": 20990
     },
     {
       "id": "lidl",
       "name": "Lidl",
       "aisle": "magasins",
+      "nonFood": true,
       "brands": [
         {
           "name": "Alesto",
@@ -4679,6 +4878,7 @@
         },
         {
           "name": "Cien",
+          "nonFood": true,
           "source": "https://en.wikipedia.org/wiki/Lidl",
           "verifiedOn": "2026-12-19"
         },
@@ -4804,58 +5004,79 @@
           "name": "Eridanous",
           "source": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/lidl-us-expands-recall-eridanous-shortbread-cookies-due-undeclared-wheat-soy-milk-egg-and-tree-nut",
           "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "W5",
+          "nonFood": true,
+          "source": "https://www.quechoisir.org/comparatif-liquide-vaisselle-n655/w5-lidl-ultra-degraissant-2-p268438/",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Floralys",
+          "nonFood": true,
+          "source": "https://www.quechoisir.org/comparatif-papier-essuie-tout-n174990/floralys-lidl-super-absorbant-p289498/",
+          "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 49077
+      "products": 49469
     },
     {
       "id": "mercadona",
       "name": "Mercadona",
       "aisle": "magasins",
+      "nonFood": true,
       "brands": [
         {
           "name": "Hacendado",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Mercadona",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Deliplus",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Mercadona",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Bosque Verde",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Mercadona",
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 15090
+      "products": 15516
     },
     {
       "id": "francap",
       "name": "Francap",
       "aisle": "magasins",
+      "nonFood": true,
       "brands": [
         {
           "name": "Belle France",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Francap",
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 2314
+      "products": 2329
     },
     {
       "id": "aldi",
       "name": "Aldi",
       "aisle": "magasins",
+      "nonFood": true,
       "brands": [
         {
           "name": "Aldi",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Aldi",
           "verifiedOn": "2026-12-19"
         },
         {
           "name": "Trader Joe’s",
+          "nonFood": true,
           "source": "https://en.wikipedia.org/wiki/Trader_Joe%27s",
           "verifiedOn": "2026-12-19"
         },
@@ -4870,7 +5091,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 28274
+      "products": 28346
     },
     {
       "id": "lavazza",
@@ -4896,7 +5117,8 @@
     {
       "id": "beiersdorf",
       "name": "Beiersdorf",
-      "aisle": "geants",
+      "aisle": "maison",
+      "nonFood": true,
       "brands": [
         {
           "name": "Nivea",
@@ -4904,58 +5126,136 @@
             "Nivea Men",
             "Nivea Sun"
           ],
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Nivea",
           "verifiedOn": "2026-12-20"
         },
         {
           "name": "Labello",
+          "nonFood": true,
           "source": "https://www.beiersdorf.com/brands",
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 713
+      "products": 1767
     },
     {
       "id": "colgate-palmolive",
       "name": "Colgate-Palmolive",
-      "aisle": "geants",
+      "aisle": "maison",
+      "nonFood": true,
       "brands": [
         {
           "name": "Colgate",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Colgate-Palmolive",
           "verifiedOn": "2026-12-20"
         },
         {
           "name": "Palmolive",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Colgate-Palmolive",
           "verifiedOn": "2026-12-20"
         },
         {
           "name": "Sanex",
+          "nonFood": true,
           "source": "https://en.wikipedia.org/wiki/Sanex",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Ajax (entretien)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Ajax"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Colgate-Palmolive",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Paic",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Colgate-Palmolive",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Soupline",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Colgate-Palmolive",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "La Croix (javel)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "La Croix",
+            "Javel La Croix"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Colgate-Palmolive",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Tahiti (douche)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Tahiti"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Colgate-Palmolive",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "elmex",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Elmex",
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 419
+      "products": 1359
     },
     {
       "id": "kimberly-clark",
       "name": "Kimberly-Clark",
-      "aisle": "geants",
+      "aisle": "maison",
       "aliases": [
         "Kenvue"
       ],
+      "nonFood": true,
       "brands": [
         {
           "name": "Le Petit Marseillais",
           "aliases": [
             "Petit Marseillais"
           ],
+          "nonFood": true,
           "source": "https://en.wikipedia.org/wiki/Kenvue",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Neutrogena",
+          "nonFood": true,
+          "source": "https://en.wikipedia.org/wiki/Neutrogena",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Listerine",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Kenvue",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Vania",
+          "nonFood": true,
+          "source": "https://www.vania.com/",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Nett",
+          "nonFood": true,
+          "source": "https://www.nett.fr/",
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 133
+      "products": 774
     },
     {
       "id": "sigma-foods",
@@ -5171,21 +5471,23 @@
     {
       "id": "sodalis",
       "name": "Sodalis",
-      "aisle": "geants",
+      "aisle": "maison",
       "aliases": [
         "Novamex"
       ],
+      "nonFood": true,
       "brands": [
         {
           "name": "L’Arbre Vert",
           "aliases": [
             "Arbre Vert"
           ],
+          "nonFood": true,
           "source": "https://www.arbrevert.fr/pages/notre-histoire",
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 55
+      "products": 92
     },
     {
       "id": "lsdh",
@@ -5446,14 +5748,16 @@
       "id": "la-fourche",
       "name": "La Fourche",
       "aisle": "magasins",
+      "nonFood": true,
       "brands": [
         {
           "name": "La Fourche",
+          "nonFood": true,
           "source": "https://lafourche.fr/collections/la-marque-la-fourche-le-sale",
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 543
+      "products": 547
     },
     {
       "id": "coteaux-nantais",
@@ -5697,17 +6001,19 @@
       "id": "hipp",
       "name": "HiPP",
       "aisle": "bio",
+      "nonFood": true,
       "brands": [
         {
           "name": "HiPP",
           "aliases": [
             "HiPP Biologique"
           ],
+          "nonFood": true,
           "source": "https://de.wikipedia.org/wiki/Hipp_(Unternehmen)",
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 1826
+      "products": 1836
     },
     {
       "id": "rapunzel",
@@ -5745,14 +6051,16 @@
       "id": "ikea",
       "name": "IKEA",
       "aisle": "magasins",
+      "nonFood": true,
       "brands": [
         {
           "name": "IKEA",
+          "nonFood": true,
           "source": "https://fr.wikipedia.org/wiki/Ikea",
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 1197
+      "products": 1201
     },
     {
       "id": "gastromer",
@@ -5770,15 +6078,17 @@
     {
       "id": "phoceenne",
       "name": "La Phocéenne de Cosmétique",
-      "aisle": "geants",
+      "aisle": "maison",
+      "nonFood": true,
       "brands": [
         {
           "name": "Le Petit Olivier",
+          "nonFood": true,
           "source": "https://lepetitolivier.fr/pages/notre-histoire",
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 52
+      "products": 82
     },
     {
       "id": "rochefontaine",
@@ -5805,6 +6115,739 @@
         }
       ],
       "products": 61
+    },
+    {
+      "id": "procter-gamble",
+      "name": "Procter & Gamble (P&G)",
+      "aisle": "maison",
+      "nonFood": true,
+      "nonFoodNames": [
+        "Procter & Gamble",
+        "Procter and Gamble",
+        "Procter et Gamble",
+        "P&G"
+      ],
+      "brands": [
+        {
+          "name": "Ariel (lessive)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Ariel"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Procter_%26_Gamble",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Dash (lessive)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Dash"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Procter_%26_Gamble",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Lenor",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Procter_%26_Gamble",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Febreze",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Procter_%26_Gamble",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Ambi Pur",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Procter_%26_Gamble",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Mr Propre",
+          "aliases": [
+            "Monsieur Propre"
+          ],
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Procter_%26_Gamble",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Swiffer",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Procter_%26_Gamble",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Fairy (entretien)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Fairy"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Procter_%26_Gamble",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Bonux",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Procter_%26_Gamble",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Pampers",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Procter_%26_Gamble",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Always (hygiène)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Always"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Procter_%26_Gamble",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Tampax",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Procter_%26_Gamble",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Gillette",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Procter_%26_Gamble",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Oral-B (hygiène)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Oral-B"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Procter_%26_Gamble",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Pantene",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Procter_%26_Gamble",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Head & Shoulders",
+          "aliases": [
+            "Head and Shoulders"
+          ],
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Procter_%26_Gamble",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Herbal Essences",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Procter_%26_Gamble",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Charmin",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Procter_%26_Gamble",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 2347
+    },
+    {
+      "id": "henkel",
+      "name": "Henkel",
+      "aisle": "maison",
+      "nonFood": true,
+      "brands": [
+        {
+          "name": "Le Chat (lessive)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Le Chat"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Henkel",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Mir (entretien)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Mir"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Henkel",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Bref (entretien)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Bref"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Henkel",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Super Croix",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Henkel",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Minidou",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Henkel",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Schwarzkopf",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Henkel",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Diadermine",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Henkel",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Vademecum",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Henkel",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Fa (hygiène)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Fa"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Henkel",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Syoss",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Henkel",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Saint Algue",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Henkel",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Maison Verte",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Henkel",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 1024
+    },
+    {
+      "id": "reckitt",
+      "name": "Reckitt",
+      "aisle": "maison",
+      "aliases": [
+        "Reckitt Benckiser"
+      ],
+      "nonFood": true,
+      "brands": [
+        {
+          "name": "Harpic",
+          "nonFood": true,
+          "source": "https://www.reckitt.com/brands/",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Finish (lave-vaisselle)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Finish"
+          ],
+          "source": "https://www.reckitt.com/brands/",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Vanish",
+          "nonFood": true,
+          "source": "https://www.reckitt.com/brands/",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Durex",
+          "nonFood": true,
+          "source": "https://www.reckitt.com/brands/",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Veet",
+          "nonFood": true,
+          "source": "https://www.reckitt.com/brands/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 522
+    },
+    {
+      "id": "vestacy",
+      "name": "Vestacy",
+      "aisle": "maison",
+      "nonFood": true,
+      "stakes": [
+        {
+          "groupID": "reckitt",
+          "label": "Reckitt garde 30 % de l’ensemble qui possède ces marques.",
+          "source": "https://www.reckitt.com/news/reckitt-completes-divestment-of-essential-home/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "brands": [
+        {
+          "name": "Air Wick",
+          "nonFood": true,
+          "source": "https://www.vestacy.com/our-brands/",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Calgon",
+          "nonFood": true,
+          "source": "https://www.vestacy.com/our-brands/",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Cillit Bang",
+          "nonFood": true,
+          "source": "https://www.vestacy.com/our-brands/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 127
+    },
+    {
+      "id": "essity",
+      "name": "Essity",
+      "aisle": "maison",
+      "nonFood": true,
+      "brands": [
+        {
+          "name": "Lotus (papier)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Lotus"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Essity",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Nana (hygiène)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Nana"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Essity",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Tena (hygiène)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Tena"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Essity",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Okay (papier)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Okay"
+          ],
+          "source": "https://www.okay.eu/fr/mentions-legales/",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Demak’Up",
+          "nonFood": true,
+          "source": "https://www.demakup.com/fr/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 154
+    },
+    {
+      "id": "sofidel",
+      "name": "Sofidel",
+      "aisle": "maison",
+      "nonFood": true,
+      "brands": [
+        {
+          "name": "Le Trèfle (papier)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Le Trèfle"
+          ],
+          "source": "https://letrefle.fr/",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Sopalin",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Sofidel",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 10
+    },
+    {
+      "id": "arbex",
+      "name": "Arbex",
+      "aisle": "maison",
+      "nonFood": true,
+      "stakes": [
+        {
+          "groupID": "kimberly-clark",
+          "label": "Kimberly-Clark détient 49 % d’Arbex.",
+          "source": "https://www.paperage.com/2026news/07-02-2026suzano-and-kimberly-clark-finalize-$3--4-billion-jv-to-create-arbex.html",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "brands": [
+        {
+          "name": "Scottex",
+          "nonFood": true,
+          "source": "https://www.paperage.com/2026news/07-02-2026suzano-and-kimberly-clark-finalize-$3--4-billion-jv-to-create-arbex.html",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Kleenex",
+          "nonFood": true,
+          "source": "https://www.paperage.com/2026news/07-02-2026suzano-and-kimberly-clark-finalize-$3--4-billion-jv-to-create-arbex.html",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 84
+    },
+    {
+      "id": "sc-johnson",
+      "name": "SC Johnson",
+      "aisle": "maison",
+      "nonFood": true,
+      "brands": [
+        {
+          "name": "Canard WC",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Canard"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Canard-WC",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Ecover",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Ecover",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Pledge",
+          "nonFood": true,
+          "source": "https://en.wikipedia.org/wiki/S._C._Johnson_%26_Son",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Glade",
+          "nonFood": true,
+          "source": "https://en.wikipedia.org/wiki/S._C._Johnson_%26_Son",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Baygon",
+          "nonFood": true,
+          "source": "https://en.wikipedia.org/wiki/S._C._Johnson_%26_Son",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Raid (insecticide)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Raid"
+          ],
+          "source": "https://en.wikipedia.org/wiki/S._C._Johnson_%26_Son",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 275
+    },
+    {
+      "id": "ac-marca",
+      "name": "AC Marca",
+      "aisle": "maison",
+      "nonFood": true,
+      "brands": [
+        {
+          "name": "Sanytol",
+          "nonFood": true,
+          "source": "https://www.sanytol.fr/mentions-legales/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 64
+    },
+    {
+      "id": "werner-mertz",
+      "name": "Werner & Mertz",
+      "aisle": "maison",
+      "nonFood": true,
+      "brands": [
+        {
+          "name": "Rainett",
+          "nonFood": true,
+          "source": "https://rainett.fr/fr/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 23
+    },
+    {
+      "id": "altair",
+      "name": "Altaïr",
+      "aisle": "maison",
+      "nonFood": true,
+      "brands": [
+        {
+          "name": "Starwax",
+          "nonFood": true,
+          "source": "https://www.starwax.fr/pages/mentions-legales",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 59
+    },
+    {
+      "id": "haleon",
+      "name": "Haleon",
+      "aisle": "maison",
+      "nonFood": true,
+      "brands": [
+        {
+          "name": "Sensodyne",
+          "nonFood": true,
+          "source": "https://www.haleon.com/our-brands",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Parodontax",
+          "nonFood": true,
+          "source": "https://www.haleon.com/our-brands",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 258
+    },
+    {
+      "id": "pierre-fabre",
+      "name": "Pierre Fabre",
+      "aisle": "maison",
+      "nonFood": true,
+      "brands": [
+        {
+          "name": "Eau Thermale Avène",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Avène"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Laboratoires_Pierre_Fabre",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Klorane",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Laboratoires_Pierre_Fabre",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "A-Derma",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Laboratoires_Pierre_Fabre",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Ducray",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Laboratoires_Pierre_Fabre",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 341
+    },
+    {
+      "id": "expanscience",
+      "name": "Expanscience",
+      "aisle": "maison",
+      "nonFood": true,
+      "brands": [
+        {
+          "name": "Mustela",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Mustela_(marque)",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 85
+    },
+    {
+      "id": "rocher",
+      "name": "Groupe Rocher",
+      "aisle": "maison",
+      "nonFood": true,
+      "brands": [
+        {
+          "name": "Yves Rocher",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Groupe_Rocher",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 425
+    },
+    {
+      "id": "nuxe",
+      "name": "Nuxe",
+      "aisle": "maison",
+      "nonFood": true,
+      "brands": [
+        {
+          "name": "Nuxe",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Nuxe",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 72
+    },
+    {
+      "id": "naos",
+      "name": "NAOS",
+      "aisle": "maison",
+      "nonFood": true,
+      "brands": [
+        {
+          "name": "Bioderma",
+          "nonFood": true,
+          "source": "https://naos.com/fr-FR",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 113
+    },
+    {
+      "id": "weleda",
+      "name": "Weleda",
+      "aisle": "maison",
+      "nonFood": true,
+      "brands": [
+        {
+          "name": "Weleda",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Weleda",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 199
+    },
+    {
+      "id": "loccitane",
+      "name": "L’Occitane",
+      "aisle": "maison",
+      "nonFood": true,
+      "brands": [
+        {
+          "name": "L’Occitane en Provence",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Melvita",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Melvita",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Melvita",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 172
+    },
+    {
+      "id": "sarbec",
+      "name": "Sarbec",
+      "aisle": "maison",
+      "nonFood": true,
+      "brands": [
+        {
+          "name": "Corine de Farme",
+          "nonFood": true,
+          "source": "https://www.corinedefarme.fr/mentions-legales/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 72
+    },
+    {
+      "id": "naturopera",
+      "name": "Naturopera",
+      "aisle": "maison",
+      "nonFood": true,
+      "brands": [
+        {
+          "name": "Pétrole Hahn",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/P%C3%A9trole_Hahn",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 37
+    },
+    {
+      "id": "clarins",
+      "name": "Clarins",
+      "aisle": "maison",
+      "nonFood": true,
+      "brands": [
+        {
+          "name": "Clarins",
+          "nonFood": true,
+          "source": "https://fr.wikipedia.org/wiki/Clarins",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 62
+    },
+    {
+      "id": "renova",
+      "name": "Renova (papier)",
+      "aisle": "maison",
+      "nonFood": true,
+      "brands": [
+        {
+          "name": "Renova (papier)",
+          "nonFood": true,
+          "nonFoodNames": [
+            "Renova"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Renova_(entreprise)",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 18
     }
   ]
 }
