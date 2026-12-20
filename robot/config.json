@@ -41,6 +41,22 @@
     {
       "date": "2027-06-30",
       "verifier": "Unilever détient-il toujours une part de Magnum Ice Cream ?"
+    },
+    {
+      "date": "2027-03-31",
+      "verifier": "Keurig Dr Pepper a-t-il séparé son activité café (L’Or, Senseo, Tassimo, Les 2 Marmottes) ?"
+    },
+    {
+      "date": "2027-03-31",
+      "verifier": "Bordeau Chesnel a-t-il été vendu par Savencia au groupe Alliance (Cobevial) ? À ajouter ensuite."
+    },
+    {
+      "date": "2027-03-31",
+      "verifier": "Lima a-t-il été vendu par Hain Celestial à Aurelius ? À ajouter ensuite."
+    },
+    {
+      "date": "2027-03-31",
+      "verifier": "Isla Délice appartient-elle bien à A&M Capital Europe ? À ajouter ensuite."
     }
   ],
   "groupes": {
@@ -165,6 +181,64 @@
     "auchan": {"wikidata": ["Q758603"], "articles": ["fr:Auchan"]},
     "plesio": {"wikidata": ["Q2670967"], "articles": ["fr:Plesio (entreprise)"]},
     "lidl": {"wikidata": ["Q151954"], "articles": ["fr:Lidl"]},
-    "mercadona": {"wikidata": ["Q377705"], "articles": ["fr:Mercadona"]}
+    "mercadona": {"wikidata": ["Q377705"], "articles": ["fr:Mercadona"]},
+    "lavazza": {"wikidata": ["Q543750"], "articles": ["fr:Lavazza"]},
+    "beiersdorf": {"wikidata": ["Q201691"], "articles": ["fr:Beiersdorf"]},
+    "colgate-palmolive": {"wikidata": ["Q609466"], "articles": ["fr:Colgate-Palmolive"]},
+    "kimberly-clark": {"wikidata": ["Q1741634"], "articles": ["en:Kimberly-Clark"]},
+    "sigma-foods": {"wikidata": [], "articles": ["fr:Groupe Aoste"]},
+    "capri-sun": {"wikidata": [], "articles": ["fr:Capri-Sun"]},
+    "grain-de-sail": {"wikidata": [], "articles": ["fr:Grain de Sail"]},
+    "flora-food": {"wikidata": ["Q60741602"], "articles": ["en:Flora Food Group"]},
+    "tereos": {"wikidata": ["Q3518328"], "articles": ["fr:Tereos"]},
+    "sudzucker": {"wikidata": [], "articles": ["fr:Saint Louis Sucre"]},
+    "vivescia": {"wikidata": ["Q3561540"], "articles": ["fr:Vivescia"]},
+    "vitagermine": {"wikidata": [], "articles": []},
+    "hh": {"wikidata": [], "articles": []},
+    "granarolo": {"wikidata": ["Q3071389"], "articles": ["en:Granarolo"]},
+    "monin": {"wikidata": [], "articles": []},
+    "sweet-oak": {"wikidata": [], "articles": []},
+    "sodalis": {"wikidata": [], "articles": []},
+    "lsdh": {"wikidata": [], "articles": []},
+    "france-prune": {"wikidata": [], "articles": []},
+    "haudecoeur": {"wikidata": [], "articles": []},
+    "pierre-schmidt": {"wikidata": [], "articles": []},
+    "ajinomoto": {"wikidata": ["Q412826"], "articles": ["fr:Ajinomoto"]},
+    "nissin": {"wikidata": ["Q53293"], "articles": ["fr:Nissin Foods"]},
+    "nissui": {"wikidata": [], "articles": ["fr:Cité Marine"]},
+    "trois-cigognes": {"wikidata": [], "articles": []},
+    "organic-stories": {"wikidata": [], "articles": []},
+    "mix-buffet": {"wikidata": [], "articles": []},
+    "moulin-des-moines": {"wikidata": [], "articles": []},
+    "belle-iloise": {"wikidata": ["Q17354025"], "articles": ["fr:La Belle-Iloise"]},
+    "henaff": {"wikidata": [], "articles": ["fr:Jean Hénaff"]},
+    "daco-france": {"wikidata": [], "articles": []},
+    "sainte-lucie": {"wikidata": [], "articles": []},
+    "saint-jean": {"wikidata": [], "articles": []},
+    "pural": {"wikidata": [], "articles": []},
+    "la-fourche": {"wikidata": [], "articles": []},
+    "coteaux-nantais": {"wikidata": [], "articles": []},
+    "isigny": {"wikidata": [], "articles": []},
+    "alsace-lait": {"wikidata": ["Q28873025"], "articles": ["fr:Laiterie coopérative alsacienne Alsace Lait"]},
+    "langelys": {"wikidata": [], "articles": []},
+    "jean-herve": {"wikidata": [], "articles": []},
+    "kaoka": {"wikidata": [], "articles": []},
+    "la-fermiere": {"wikidata": [], "articles": []},
+    "emile-noel": {"wikidata": [], "articles": []},
+    "huilerie-moog": {"wikidata": [], "articles": []},
+    "nxtfood": {"wikidata": [], "articles": []},
+    "sabarot": {"wikidata": [], "articles": []},
+    "guyader": {"wikidata": [], "articles": []},
+    "biscuiterie-abbaye": {"wikidata": [], "articles": []},
+    "gonidec": {"wikidata": ["Q2994599"], "articles": ["fr:Conserverie Gonidec"]},
+    "seeberger": {"wikidata": ["Q2264574"], "articles": ["de:Seeberger (Unternehmen)"]},
+    "cqlp": {"wikidata": ["Q107327145"], "articles": ["fr:C'est qui le Patron ?!"]},
+    "hipp": {"wikidata": ["Q1619925"], "articles": ["de:Hipp Holding"]},
+    "rapunzel": {"wikidata": ["Q2131687"], "articles": ["de:Rapunzel Naturkost"]},
+    "alnatura": {"wikidata": ["Q876811"], "articles": ["fr:Alnatura"]},
+    "ikea": {"wikidata": ["Q54078"], "articles": ["fr:Ikea"]},
+    "gastromer": {"wikidata": [], "articles": []},
+    "phoceenne": {"wikidata": [], "articles": []},
+    "rochefontaine": {"wikidata": [], "articles": []}
   }
 }

@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": 2026121904,
-  "publishedOn": "2026-12-19",
+  "version": 2026122001,
+  "publishedOn": "2026-12-20",
   "groups": [
     {
       "id": "nestle",
@@ -1444,9 +1444,18 @@
           "name": "Carré Frais",
           "source": "https://fr.wikipedia.org/wiki/Carr%C3%A9_Frais",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Villars",
+          "aliases": [
+            "Chocolat Villars",
+            "Villars Maître Chocolatier"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Chocolat_Villars",
+          "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 2299
+      "products": 2462
     },
     {
       "id": "bel",
@@ -1960,9 +1969,22 @@
           "name": "Destination Bio",
           "source": "https://fr.wikipedia.org/wiki/Ecotone_(entreprise)",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Tanoshi",
+          "source": "https://www.tanoshi.fr/mentions-legales/",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Gayelord Hauser",
+          "aliases": [
+            "Gaylord Hauser"
+          ],
+          "source": "https://www.gayelord-hauser.fr/mentions-legales",
+          "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 4135
+      "products": 4466
     },
     {
       "id": "nutrition-sante",
@@ -1989,9 +2011,22 @@
           "name": "Gerlinéa",
           "source": "https://www.lsa-conso.fr/gerlinea/",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Isostar",
+          "source": "https://www.nutritionetsante.com/nos-marques/",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Valpibio",
+          "aliases": [
+            "Valpiform"
+          ],
+          "source": "https://www.nutritionetsante.com/nos-marques/",
+          "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 1339
+      "products": 1669
     },
     {
       "id": "suntory",
@@ -2105,9 +2140,19 @@
           "name": "Costa d’Oro",
           "source": "https://fr.wikipedia.org/wiki/Avril_(entreprise)",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Vivien Paille",
+          "source": "https://www.reussir.fr/articles/vivien-paille-rachete-par-avril",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Hari&Co",
+          "source": "https://www.reussir.fr/articles/proteines-vegetales-avril-entre-au-capital-de-harico",
+          "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 941
+      "products": 1172
     },
     {
       "id": "bonduelle",
@@ -2179,9 +2224,14 @@
           "name": "Silver Spoon",
           "source": "https://en.wikipedia.org/wiki/Associated_British_Foods",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "La Tisanière",
+          "source": "https://www.bible-marques.fr/la-tisaniere.html",
+          "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 2657
+      "products": 2736
     },
     {
       "id": "lindt",
@@ -2846,9 +2896,45 @@
           "name": "Dr Pepper",
           "source": "https://en.wikipedia.org/wiki/Keurig_Dr_Pepper",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "L’Or Espresso",
+          "aliases": [
+            "L’Or Barista"
+          ],
+          "source": "https://www.jdepeets.com/brands/",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Senseo",
+          "source": "https://fr.wikipedia.org/wiki/Senseo",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Tassimo",
+          "source": "https://fr.wikipedia.org/wiki/Tassimo",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Jacques Vabre",
+          "source": "https://fr.wikipedia.org/wiki/Jacques_Vabre",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Les 2 Marmottes",
+          "aliases": [
+            "2 Marmottes",
+            "Les Deux Marmottes"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Les_2_Marmottes",
+          "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 582
+      "products": 1182,
+      "aliases": [
+        "Jacobs Douwe Egberts",
+        "JDE Peet’s"
+      ]
     },
     {
       "id": "lea-nature",
@@ -2882,9 +2968,19 @@
           "name": "Le Pain des Fleurs",
           "source": "https://www.ekibio.fr/",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Vitamont",
+          "source": "https://www.lejournaldesentreprises.com/breve/vitamont-lea-nature-entre-au-capital-de-manufacture-bordeaux-2048384",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Ma vie sans gluten",
+          "source": "https://www.maviesansgluten.bio/qui-sommes-nous/",
+          "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 2852
+      "products": 3261
     },
     {
       "id": "happyvore",
@@ -2987,9 +3083,14 @@
           "name": "Taureau Ailé",
           "source": "https://fr.wikipedia.org/wiki/Taureau_ail%C3%A9",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Celnat",
+          "source": "https://www.reussir.fr/articles/40-ans-celnat-setend-au-dela-du-circuit-bio-0",
+          "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 381
+      "products": 870
     },
     {
       "id": "lotus-bakeries",
@@ -3309,9 +3410,17 @@
           "name": "Grandeur Nature",
           "source": "https://fr.wikipedia.org/wiki/Sill_Entreprises",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Le Gall",
+          "aliases": [
+            "Laiterie Le Gall"
+          ],
+          "source": "https://www.laiterie-legall.fr/en/legal-notice/",
+          "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 535
+      "products": 647
     },
     {
       "id": "picard",
@@ -3358,9 +3467,14 @@
           "name": "Pierre Martinet",
           "source": "https://fr.wikipedia.org/wiki/LDC_(entreprise)",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Agis",
+          "source": "https://www.agis-sa.fr/mentions-legales-et-cgu",
+          "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 8136
+      "products": 8438
     },
     {
       "id": "agrial",
@@ -3485,9 +3599,22 @@
           "name": "Liebig",
           "source": "https://fr.wikipedia.org/wiki/Liebig_(marque)",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Royco",
+          "source": "https://www.royco.fr/mentions-legales/",
+          "verifiedOn": "2026-12-20",
+          "stakes": [
+            {
+              "groupID": "unilever",
+              "label": "En Indonésie et au Kenya, Royco est le nom local de Knorr.",
+              "source": "https://en.wikipedia.org/wiki/Knorr_(brand)",
+              "verifiedOn": "2026-12-20"
+            }
+          ]
         }
       ],
-      "products": 594
+      "products": 850
     },
     {
       "id": "eureden",
@@ -3552,9 +3679,27 @@
           "name": "Teisseire",
           "source": "https://fr.wikipedia.org/wiki/Teisseire_(entreprise)",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Tourtel",
+          "aliases": [
+            "Tourtel Twist"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Tourtel",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Moulin de Valdonne",
+          "source": "https://fr.wikipedia.org/wiki/Teisseire_(entreprise)",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Pressade",
+          "source": "https://en.wikipedia.org/wiki/Britvic",
+          "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 902
+      "products": 1350
     },
     {
       "id": "dr-oetker",
@@ -3879,9 +4024,17 @@
           "name": "Mentos",
           "source": "https://fr.wikipedia.org/wiki/Mentos",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Hollywood",
+          "aliases": [
+            "Hollywood Chewing Gum"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Hollywood_(chewing-gum)",
+          "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 1571
+      "products": 1932
     },
     {
       "id": "decathlon",
@@ -4374,9 +4527,14 @@
           ],
           "source": "https://www.magasins-u.com/content/dam/ufrfront/edito/assets-u/pdf/communiqu%C3%A9s-de-presse/2024/Journee_Engagee_U_09_2024.pdf.coredownload.inline.pdf",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Prix Mini",
+          "source": "https://lavienne.ufcquechoisir.fr/wp-content/uploads/sites/92/2023/01/Hard-discount-3-oct-2022.pdf",
+          "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 12933
+      "products": 13256
     },
     {
       "id": "auchan",
@@ -4611,9 +4769,44 @@
           ],
           "source": "https://www.bonial.fr/magazine/quelles-sont-les-differentes-marques-distributeurs-des-enseignes/",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Favorina",
+          "source": "https://www.quechoisir.org/comparatif-chocolats-de-paques-n175310/lidl-favorina-canard-chocolat-au-lait-p289902/",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Mister Choc",
+          "source": "https://www.bromley.gov.uk/leaflet/326348/22/680/d",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Vitasia",
+          "source": "https://www.foodsafetynews.com/2026/08/wok-spice-mix-recalled-after-testing-shows-salmonella/",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "McEnnedy",
+          "source": "https://www.bromley.gov.uk/leaflet/324482/22/680/d",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Belbake",
+          "source": "https://www.bromley.gov.uk/leaflet/316186/22/680/d",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Lidl Deluxe",
+          "source": "https://fda.gov/safety/recalls-market-withdrawals-safety-alerts/lidl-voluntarily-recalls-deluxe-branded-macarons-party-edition-due-undeclared-allergens",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Eridanous",
+          "source": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/lidl-us-expands-recall-eridanous-shortbread-cookies-due-undeclared-wheat-soy-milk-egg-and-tree-nut",
+          "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 45888
+      "products": 49077
     },
     {
       "id": "mercadona",
@@ -4678,6 +4871,940 @@
         }
       ],
       "products": 28274
+    },
+    {
+      "id": "lavazza",
+      "name": "Lavazza",
+      "aisle": "boissons",
+      "aliases": [
+        "Luigi Lavazza S.p.A."
+      ],
+      "brands": [
+        {
+          "name": "Lavazza",
+          "source": "https://fr.wikipedia.org/wiki/Lavazza",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Carte Noire",
+          "source": "https://fr.wikipedia.org/wiki/Carte_Noire",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 739
+    },
+    {
+      "id": "beiersdorf",
+      "name": "Beiersdorf",
+      "aisle": "geants",
+      "brands": [
+        {
+          "name": "Nivea",
+          "aliases": [
+            "Nivea Men",
+            "Nivea Sun"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Nivea",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Labello",
+          "source": "https://www.beiersdorf.com/brands",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 713
+    },
+    {
+      "id": "colgate-palmolive",
+      "name": "Colgate-Palmolive",
+      "aisle": "geants",
+      "brands": [
+        {
+          "name": "Colgate",
+          "source": "https://fr.wikipedia.org/wiki/Colgate-Palmolive",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Palmolive",
+          "source": "https://fr.wikipedia.org/wiki/Colgate-Palmolive",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Sanex",
+          "source": "https://en.wikipedia.org/wiki/Sanex",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 419
+    },
+    {
+      "id": "kimberly-clark",
+      "name": "Kimberly-Clark",
+      "aisle": "geants",
+      "aliases": [
+        "Kenvue"
+      ],
+      "brands": [
+        {
+          "name": "Le Petit Marseillais",
+          "aliases": [
+            "Petit Marseillais"
+          ],
+          "source": "https://en.wikipedia.org/wiki/Kenvue",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 133
+    },
+    {
+      "id": "sigma-foods",
+      "name": "Sigma Foods",
+      "aisle": "viande",
+      "aliases": [
+        "Sigma Alimentos",
+        "Campofrío Food Group",
+        "Groupe Aoste"
+      ],
+      "brands": [
+        {
+          "name": "Aoste",
+          "source": "https://fr.wikipedia.org/wiki/Groupe_Aoste",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Justin Bridou",
+          "source": "https://fr.wikipedia.org/wiki/Justin_Bridou",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Cochonou",
+          "source": "https://www.lequotidiendesentreprises.fr/entreprises/qui-possede/cochonou-lhistoire-cachee-derriere-le-saucisson-du-tour/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 771
+    },
+    {
+      "id": "capri-sun",
+      "name": "Capri Sun Group",
+      "aisle": "boissons",
+      "brands": [
+        {
+          "name": "Capri-Sun",
+          "aliases": [
+            "Capri-Sonne"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Capri-Sun",
+          "verifiedOn": "2026-12-20",
+          "stakes": [
+            {
+              "groupID": "kraft-heinz",
+              "label": "Kraft Heinz vend Capri-Sun sous licence aux États-Unis et au Canada.",
+              "source": "https://www.foodengineeringmag.com/articles/100448-the-kraft-heinz-companys-capri-sun-brand-uses-monk-fruit-to-cut-sugar-across-juice-drink-portfolio",
+              "verifiedOn": "2026-12-20"
+            }
+          ]
+        }
+      ],
+      "products": 343
+    },
+    {
+      "id": "flora-food",
+      "name": "Flora Food Group",
+      "aisle": "epicerie",
+      "aliases": [
+        "Upfield"
+      ],
+      "brands": [
+        {
+          "name": "Planta Fin",
+          "source": "https://www.plantafin.fr/notre-histoire",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Violife",
+          "source": "https://en.wikipedia.org/wiki/Flora_Food_Group",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 540
+    },
+    {
+      "id": "tereos",
+      "name": "Tereos",
+      "aisle": "epicerie",
+      "aliases": [
+        "Tereos France"
+      ],
+      "brands": [
+        {
+          "name": "Béghin Say",
+          "source": "https://fr.wikipedia.org/wiki/B%C3%A9ghin_Say",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 127
+    },
+    {
+      "id": "sudzucker",
+      "name": "Südzucker",
+      "aisle": "epicerie",
+      "aliases": [
+        "Saint Louis Sucre"
+      ],
+      "brands": [
+        {
+          "name": "Saint Louis",
+          "source": "https://www.saintlouis-sucre.com/qui-sommes-nous/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 188
+    },
+    {
+      "id": "vivescia",
+      "name": "Vivescia",
+      "aisle": "epicerie",
+      "aliases": [
+        "Grands Moulins de Paris"
+      ],
+      "brands": [
+        {
+          "name": "Francine",
+          "source": "https://www.francine.com/notre-histoire",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 113
+    },
+    {
+      "id": "vitagermine",
+      "name": "Vitagermine",
+      "aisle": "bio",
+      "brands": [
+        {
+          "name": "Babybio",
+          "aliases": [
+            "Babybio Junior"
+          ],
+          "source": "https://www.babybio.fr/fr/content/2-mentions-legales",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Vitabio",
+          "source": "https://www.vitabio.fr/fr/content/2-mentions-legales",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 711
+    },
+    {
+      "id": "hh",
+      "name": "H&H Group",
+      "aisle": "bio",
+      "aliases": [
+        "Health & Happiness France"
+      ],
+      "brands": [
+        {
+          "name": "Good Goût",
+          "source": "https://www.hh.global/our-group/our-brands",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 211
+    },
+    {
+      "id": "granarolo",
+      "name": "Granarolo",
+      "aisle": "lait",
+      "brands": [
+        {
+          "name": "Casa Azzurra",
+          "source": "https://www.casa-azzurra-italia.fr/marque-casa-azzurra/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 807
+    },
+    {
+      "id": "monin",
+      "name": "Monin",
+      "aisle": "boissons",
+      "aliases": [
+        "Groupe Monin"
+      ],
+      "brands": [
+        {
+          "name": "La Maison Guiot",
+          "aliases": [
+            "Guiot"
+          ],
+          "source": "https://www.agra.fr/articles/monin-clarifie-son-offre-en-grande-distribution",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Monin",
+          "source": "https://www.agra.fr/articles/monin-clarifie-son-offre-en-grande-distribution",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 1033
+    },
+    {
+      "id": "sweet-oak",
+      "name": "Sweet Oak",
+      "aisle": "sucre",
+      "aliases": [
+        "Merisant France"
+      ],
+      "brands": [
+        {
+          "name": "Pure Via",
+          "source": "https://www.purevia.fr/mentions-legales",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 180
+    },
+    {
+      "id": "sodalis",
+      "name": "Sodalis",
+      "aisle": "geants",
+      "aliases": [
+        "Novamex"
+      ],
+      "brands": [
+        {
+          "name": "L’Arbre Vert",
+          "aliases": [
+            "Arbre Vert"
+          ],
+          "source": "https://www.arbrevert.fr/pages/notre-histoire",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 55
+    },
+    {
+      "id": "lsdh",
+      "name": "LSDH",
+      "aisle": "boissons",
+      "aliases": [
+        "Laiterie de Saint-Denis-de-l’Hôtel"
+      ],
+      "brands": [
+        {
+          "name": "Cidou",
+          "source": "https://www.cidou.fr/notre-histoire/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 129
+    },
+    {
+      "id": "france-prune",
+      "name": "France Prune",
+      "aisle": "epicerie",
+      "brands": [
+        {
+          "name": "Maître Prunille",
+          "source": "https://maitreprunille.com/notre-groupe-cooperatif/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 345
+    },
+    {
+      "id": "haudecoeur",
+      "name": "Haudecœur",
+      "aisle": "epicerie",
+      "aliases": [
+        "Haudecoeur"
+      ],
+      "brands": [
+        {
+          "name": "Samia",
+          "source": "https://www.samia.fr/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 307
+    },
+    {
+      "id": "pierre-schmidt",
+      "name": "Pierre Schmidt",
+      "aisle": "viande",
+      "aliases": [
+        "Groupe Pierre Schmidt"
+      ],
+      "brands": [
+        {
+          "name": "Stoeffler",
+          "source": "https://www.stoeffler.com/nous-connaitre/notre-histoire-2/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 350
+    },
+    {
+      "id": "ajinomoto",
+      "name": "Ajinomoto",
+      "aisle": "epicerie",
+      "brands": [
+        {
+          "name": "Ajinomoto",
+          "source": "https://fr.wikipedia.org/wiki/Ajinomoto",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Oyakata",
+          "source": "https://oyakata.fr/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 610
+    },
+    {
+      "id": "nissin",
+      "name": "Nissin Foods",
+      "aisle": "epicerie",
+      "brands": [
+        {
+          "name": "Nissin",
+          "aliases": [
+            "Cup Noodles"
+          ],
+          "source": "https://fr.wikipedia.org/wiki/Nissin_Foods",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 1031
+    },
+    {
+      "id": "nissui",
+      "name": "Nissui",
+      "aisle": "viande",
+      "brands": [
+        {
+          "name": "Cité Marine",
+          "source": "https://www.nissui.co.jp/english/news/20250804E.html",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 317
+    },
+    {
+      "id": "trois-cigognes",
+      "name": "Aux Trois Cigognes",
+      "aisle": "sucre",
+      "brands": [
+        {
+          "name": "La Mère Poulard",
+          "source": "https://www.lejournaldesentreprises.com/article/le-groupe-la-mere-poulard-cede-sa-biscuiterie-bretillienne-un-groupe-nordiste-2128187",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 303
+    },
+    {
+      "id": "organic-stories",
+      "name": "Organic Stories",
+      "aisle": "bio",
+      "brands": [
+        {
+          "name": "Prosain",
+          "source": "https://www.reussir.fr/articles/favrichon-vignon-deploie-ses-cereales-bios-en-gms",
+          "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Favrichon",
+          "source": "https://www.reussir.fr/articles/favrichon-vignon-deploie-ses-cereales-bios-en-gms",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 448
+    },
+    {
+      "id": "mix-buffet",
+      "name": "Mix Buffet",
+      "aisle": "viande",
+      "brands": [
+        {
+          "name": "Mix Buffet",
+          "source": "https://mixbuffet.fr/qui-sommes-nous/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 564
+    },
+    {
+      "id": "moulin-des-moines",
+      "name": "Moulin des Moines",
+      "aisle": "bio",
+      "aliases": [
+        "Moulin Meckert Diemer"
+      ],
+      "brands": [
+        {
+          "name": "Moulin des Moines",
+          "source": "https://moulindesmoines.com/content/120-a-propos",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 1069
+    },
+    {
+      "id": "belle-iloise",
+      "name": "La belle-iloise",
+      "aisle": "viande",
+      "brands": [
+        {
+          "name": "La belle-iloise",
+          "source": "https://www.labelleiloise.fr/fr/information/notre-histoire-44",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 446
+    },
+    {
+      "id": "henaff",
+      "name": "Jean Hénaff",
+      "aisle": "viande",
+      "aliases": [
+        "Groupe Jean Hénaff"
+      ],
+      "brands": [
+        {
+          "name": "Hénaff",
+          "aliases": [
+            "Jean Hénaff"
+          ],
+          "source": "https://www.lejournaldesentreprises.com/article/du-pate-la-gastronomie-le-groupe-jean-henaff-se-distingue-depuis-120-ans-2100346",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 315
+    },
+    {
+      "id": "daco-france",
+      "name": "Daco France",
+      "aisle": "epicerie",
+      "brands": [
+        {
+          "name": "Daco Bello",
+          "source": "https://dacobello.com/pages/notre-histoire",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 500
+    },
+    {
+      "id": "sainte-lucie",
+      "name": "Sainte Lucie",
+      "aisle": "epicerie",
+      "brands": [
+        {
+          "name": "Sainte Lucie",
+          "source": "https://www.lagazettefrance.fr/article/sainte-lucie-fete-ses-140-ans-et-signe-une-nouvelle-identite",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 610
+    },
+    {
+      "id": "saint-jean",
+      "name": "Saint Jean",
+      "aisle": "viande",
+      "aliases": [
+        "Saint Jean Groupe"
+      ],
+      "brands": [
+        {
+          "name": "Saint Jean",
+          "source": "https://www.saint-jean.fr/mentions-legales",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 347
+    },
+    {
+      "id": "pural",
+      "name": "Pural",
+      "aisle": "bio",
+      "brands": [
+        {
+          "name": "Pural",
+          "source": "https://www.pural.fr/histoire-creation-entreprise-bio",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 337
+    },
+    {
+      "id": "la-fourche",
+      "name": "La Fourche",
+      "aisle": "magasins",
+      "brands": [
+        {
+          "name": "La Fourche",
+          "source": "https://lafourche.fr/collections/la-marque-la-fourche-le-sale",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 543
+    },
+    {
+      "id": "coteaux-nantais",
+      "name": "Les Côteaux Nantais",
+      "aisle": "bio",
+      "brands": [
+        {
+          "name": "Côteaux Nantais",
+          "aliases": [
+            "Les Côteaux Nantais"
+          ],
+          "source": "https://www.coteaux-nantais.com/mentions-legales",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 398
+    },
+    {
+      "id": "isigny",
+      "name": "Isigny Sainte-Mère",
+      "aisle": "lait",
+      "aliases": [
+        "Coopérative Isigny Sainte-Mère"
+      ],
+      "brands": [
+        {
+          "name": "Isigny Sainte-Mère",
+          "aliases": [
+            "Isigny Ste Mère"
+          ],
+          "source": "https://www.isigny-ste-mere.com/mentions-legales/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 184
+    },
+    {
+      "id": "alsace-lait",
+      "name": "Alsace Lait",
+      "aisle": "lait",
+      "aliases": [
+        "Coopérative Alsace Lait"
+      ],
+      "brands": [
+        {
+          "name": "Alsace Lait",
+          "source": "https://fr.wikipedia.org/wiki/Laiterie_coop%C3%A9rative_alsacienne_Alsace_Lait",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 148
+    },
+    {
+      "id": "langelys",
+      "name": "L’Angélys",
+      "aisle": "surgeles",
+      "brands": [
+        {
+          "name": "L’Angélys",
+          "source": "https://www.langelys.com/notre-histoire/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 204
+    },
+    {
+      "id": "jean-herve",
+      "name": "Jean Hervé",
+      "aisle": "bio",
+      "brands": [
+        {
+          "name": "Jean Hervé",
+          "source": "https://www.jeanherve.fr/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 188
+    },
+    {
+      "id": "kaoka",
+      "name": "Kaoka",
+      "aisle": "sucre",
+      "aliases": [
+        "KAOKA SAS"
+      ],
+      "brands": [
+        {
+          "name": "Kaoka",
+          "source": "https://www.kaoka.fr/notre-histoire/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 77
+    },
+    {
+      "id": "la-fermiere",
+      "name": "La Fermière",
+      "aisle": "lait",
+      "brands": [
+        {
+          "name": "La Fermière",
+          "source": "https://www.lafermiere.com/notre-histoire/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 230
+    },
+    {
+      "id": "emile-noel",
+      "name": "Emile Noël",
+      "aisle": "bio",
+      "aliases": [
+        "Huilerie Emile Noël"
+      ],
+      "brands": [
+        {
+          "name": "Emile Noël",
+          "source": "https://www.emilenoel.com/pages/notre-histoire",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 310
+    },
+    {
+      "id": "huilerie-moog",
+      "name": "Huilerie Moog",
+      "aisle": "bio",
+      "brands": [
+        {
+          "name": "Bio Planète",
+          "source": "https://www.bioplanete.bio/origine/huilerie-moog/histoire/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 283
+    },
+    {
+      "id": "nxtfood",
+      "name": "Nxtfood",
+      "aisle": "bio",
+      "brands": [
+        {
+          "name": "Accro",
+          "source": "https://accro.fr/mentions-legales/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 47
+    },
+    {
+      "id": "sabarot",
+      "name": "Sabarot",
+      "aisle": "epicerie",
+      "aliases": [
+        "Sabarot Wassner"
+      ],
+      "brands": [
+        {
+          "name": "Sabarot",
+          "source": "https://www.sabarot.com/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 299
+    },
+    {
+      "id": "guyader",
+      "name": "Guyader Gastronomie",
+      "aisle": "viande",
+      "brands": [
+        {
+          "name": "Guyader",
+          "source": "https://www.guyader.com/mentions-legales/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 432
+    },
+    {
+      "id": "biscuiterie-abbaye",
+      "name": "Biscuiterie de l’Abbaye",
+      "aisle": "sucre",
+      "brands": [
+        {
+          "name": "Biscuiterie de l’Abbaye",
+          "source": "https://www.biscuiterie-abbaye.com/fr/content/9-notre-histoire",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 171
+    },
+    {
+      "id": "gonidec",
+      "name": "Conserverie Gonidec",
+      "aisle": "viande",
+      "aliases": [
+        "Gonidec"
+      ],
+      "brands": [
+        {
+          "name": "Les Mouettes d’Arvor",
+          "aliases": [
+            "Mouettes d’Arvor"
+          ],
+          "source": "https://www.gonidec.com/content/6-une-histoire-de-famille",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 142
+    },
+    {
+      "id": "seeberger",
+      "name": "Seeberger",
+      "aisle": "epicerie",
+      "brands": [
+        {
+          "name": "Seeberger",
+          "source": "https://de.wikipedia.org/wiki/Seeberger_(Unternehmen)",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 426
+    },
+    {
+      "id": "cqlp",
+      "name": "C’est qui le Patron ?!",
+      "aisle": "epicerie",
+      "aliases": [
+        "La Marque du Consommateur"
+      ],
+      "brands": [
+        {
+          "name": "C’est qui le Patron ?!",
+          "source": "https://fr.wikipedia.org/wiki/C%27est_qui_le_Patron_%3F!",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 93
+    },
+    {
+      "id": "hipp",
+      "name": "HiPP",
+      "aisle": "bio",
+      "brands": [
+        {
+          "name": "HiPP",
+          "aliases": [
+            "HiPP Biologique"
+          ],
+          "source": "https://de.wikipedia.org/wiki/Hipp_(Unternehmen)",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 1826
+    },
+    {
+      "id": "rapunzel",
+      "name": "Rapunzel Naturkost",
+      "aisle": "bio",
+      "aliases": [
+        "Rapunzel Naturkost GmbH & Co. KG"
+      ],
+      "brands": [
+        {
+          "name": "Rapunzel",
+          "source": "https://de.wikipedia.org/wiki/Rapunzel_Naturkost",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 1069
+    },
+    {
+      "id": "alnatura",
+      "name": "Alnatura",
+      "aisle": "magasins",
+      "aliases": [
+        "Alnatura GmbH"
+      ],
+      "brands": [
+        {
+          "name": "Alnatura",
+          "source": "https://fr.wikipedia.org/wiki/Alnatura",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 2634
+    },
+    {
+      "id": "ikea",
+      "name": "IKEA",
+      "aisle": "magasins",
+      "brands": [
+        {
+          "name": "IKEA",
+          "source": "https://fr.wikipedia.org/wiki/Ikea",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 1197
+    },
+    {
+      "id": "gastromer",
+      "name": "Gastromer",
+      "aisle": "viande",
+      "brands": [
+        {
+          "name": "Gastromer",
+          "source": "https://www.gastromer.fr/notre-histoire/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 118
+    },
+    {
+      "id": "phoceenne",
+      "name": "La Phocéenne de Cosmétique",
+      "aisle": "geants",
+      "brands": [
+        {
+          "name": "Le Petit Olivier",
+          "source": "https://lepetitolivier.fr/pages/notre-histoire",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 52
+    },
+    {
+      "id": "rochefontaine",
+      "name": "Rochefontaine",
+      "aisle": "epicerie",
+      "brands": [
+        {
+          "name": "Rochefontaine",
+          "source": "https://www.rochefontaine.com/",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 110
+    },
+    {
+      "id": "grain-de-sail",
+      "name": "Grain de Sail",
+      "aisle": "sucre",
+      "brands": [
+        {
+          "name": "Grain de Sail",
+          "source": "https://fr.wikipedia.org/wiki/Grain_de_Sail",
+          "verifiedOn": "2026-12-20"
+        }
+      ],
+      "products": 61
     }
   ]
 }
