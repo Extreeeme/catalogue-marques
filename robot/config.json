@@ -266,6 +266,7 @@
     "sarbec": {"wikidata": [], "articles": []},
     "naturopera": {"wikidata": [], "articles": []},
     "clarins": {"wikidata": ["Q2975619"], "articles": ["fr:Clarins"]},
-    "renova": {"wikidata": ["Q1129700"], "articles": ["fr:Renova (entreprise)"]}
+    "renova": {"wikidata": ["Q1129700"], "articles": ["fr:Renova (entreprise)"]},
+    "barry-callebaut": {"wikidata": ["Q809018"], "articles": ["fr:Barry Callebaut"]}
   }
 }
