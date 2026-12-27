@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": 2026122002,
-  "publishedOn": "2026-12-20",
+  "version": 2026122701,
+  "publishedOn": "2026-12-27",
   "groups": [
     {
       "id": "nestle",
@@ -210,7 +210,8 @@
       "aisle": "sucre",
       "aliases": [
         "Carambar & Co",
-        "Ferrero France"
+        "Ferrero France",
+        "Ferrero Technical Services Srl"
       ],
       "brands": [
         {
@@ -627,6 +628,11 @@
           ],
           "source": "https://en.wikipedia.org/wiki/Costa_Coffee",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Cappy",
+          "source": "https://en.wikipedia.org/wiki/Cappy_(juice)",
+          "verifiedOn": "2026-12-24"
         }
       ],
       "products": 10172
@@ -2252,6 +2258,11 @@
           "name": "Hari&Co",
           "source": "https://www.reussir.fr/articles/proteines-vegetales-avril-entre-au-capital-de-harico",
           "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Soléou",
+          "source": "https://www.soleou.fr/contenu/6-notre-histoire",
+          "verifiedOn": "2026-12-24"
         }
       ],
       "products": 1172
@@ -3875,6 +3886,9 @@
       "id": "labeyrie-fine-foods",
       "name": "Labeyrie Fine Foods",
       "aisle": "viande",
+      "aliases": [
+        "Labeyrie Fine Foods France"
+      ],
       "brands": [
         {
           "name": "Labeyrie",
@@ -3962,6 +3976,16 @@
           "name": "Sidi Ali",
           "source": "https://fr.wikipedia.org/wiki/Groupe_Holmarcom",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Aïn Atlas",
+          "source": "https://fr.le360.ma/economie/ain-atlas-apres-une-fake-news-les-eaux-minerales-doulmes-visee-par-un-boycott_3WCJB33K4NFTNEECPGV5RQTM24/",
+          "verifiedOn": "2026-12-24"
+        },
+        {
+          "name": "Oulmès",
+          "source": "https://fr.le360.ma/economie/ain-atlas-apres-une-fake-news-les-eaux-minerales-doulmes-visee-par-un-boycott_3WCJB33K4NFTNEECPGV5RQTM24/",
+          "verifiedOn": "2026-12-24"
         }
       ],
       "products": 17
@@ -4052,11 +4076,19 @@
       "id": "michaud",
       "name": "Famille Michaud Apiculteurs",
       "aisle": "sucre",
+      "aliases": [
+        "Famille Michaud"
+      ],
       "brands": [
         {
           "name": "Lune de Miel",
           "source": "https://fr.wikipedia.org/wiki/Famille_Michaud_apiculteurs",
           "verifiedOn": "2026-12-19"
+        },
+        {
+          "name": "Maple Joe",
+          "source": "https://fr.wikipedia.org/wiki/Famille_Michaud_apiculteurs",
+          "verifiedOn": "2026-12-24"
         }
       ],
       "products": 141
@@ -4128,7 +4160,8 @@
       "name": "Sweet Products",
       "aisle": "sucre",
       "aliases": [
-        "Baronie"
+        "Baronie",
+        "Stollwerck"
       ],
       "brands": [
         {
@@ -4997,13 +5030,13 @@
         },
         {
           "name": "Lidl Deluxe",
-          "source": "https://fda.gov/safety/recalls-market-withdrawals-safety-alerts/lidl-voluntarily-recalls-deluxe-branded-macarons-party-edition-due-undeclared-allergens",
-          "verifiedOn": "2026-12-20"
+          "source": "https://www.esmmagazine.com/private-label/lidl-gbs-premium-private-label-range-exceeds-1bn-in-annual-sales-325556",
+          "verifiedOn": "2026-12-24"
         },
         {
           "name": "Eridanous",
-          "source": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/lidl-us-expands-recall-eridanous-shortbread-cookies-due-undeclared-wheat-soy-milk-egg-and-tree-nut",
-          "verifiedOn": "2026-12-20"
+          "source": "https://www.esmmagazine.com/private-label/ioniki-toasts-success-european-private-label-awards-55583",
+          "verifiedOn": "2026-12-24"
         },
         {
           "name": "W5",
@@ -5326,6 +5359,11 @@
           "name": "Violife",
           "source": "https://en.wikipedia.org/wiki/Flora_Food_Group",
           "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "ProActiv",
+          "source": "https://www.ocado.com/products/proactiv-olive-oil-alternative-to-spreadable-butter/30247011",
+          "verifiedOn": "2026-12-24"
         }
       ],
       "products": 540
@@ -5464,6 +5502,11 @@
           "name": "Pure Via",
           "source": "https://www.purevia.fr/mentions-legales",
           "verifiedOn": "2026-12-20"
+        },
+        {
+          "name": "Canderel",
+          "source": "https://www.canderel.fr/mentions-legales",
+          "verifiedOn": "2026-12-24"
         }
       ],
       "products": 180
@@ -6848,6 +6891,37 @@
         }
       ],
       "products": 18
+    },
+    {
+      "id": "barry-callebaut",
+      "name": "Barry Callebaut",
+      "aisle": "sucre",
+      "brands": [
+        {
+          "name": "Van Houten",
+          "source": "https://fr.wikipedia.org/wiki/Barry_Callebaut",
+          "verifiedOn": "2026-12-24",
+          "stakes": [
+            {
+              "groupID": "sweet-products",
+              "label": "Stollwerck, filiale de Baronie (Sweet Products), vend le cacao en poudre Van Houten en France.",
+              "source": "https://www.chronodrive.com/van-houten--loriginal---cacao-en-poudre-non-sucre-P16247",
+              "verifiedOn": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "name": "Callebaut",
+          "source": "https://fr.wikipedia.org/wiki/Barry_Callebaut",
+          "verifiedOn": "2026-12-24"
+        },
+        {
+          "name": "Cacao Barry",
+          "source": "https://fr.wikipedia.org/wiki/Barry_Callebaut",
+          "verifiedOn": "2026-12-24"
+        }
+      ],
+      "products": 0
     }
   ]
 }
