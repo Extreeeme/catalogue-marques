@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": 2026122701,
+  "version": 2026122702,
   "publishedOn": "2026-12-27",
   "groups": [
     {
@@ -6919,6 +6919,38 @@
           "name": "Cacao Barry",
           "source": "https://fr.wikipedia.org/wiki/Barry_Callebaut",
           "verifiedOn": "2026-12-24"
+        }
+      ],
+      "products": 0
+    },
+    {
+      "id": "hormel",
+      "name": "Hormel Foods",
+      "aisle": "epicerie",
+      "aliases": [
+        "Hormel"
+      ],
+      "brands": [
+        {
+          "name": "Skippy",
+          "source": "https://en.wikipedia.org/wiki/Hormel_Foods",
+          "verifiedOn": "2026-12-27"
+        }
+      ],
+      "products": 0
+    },
+    {
+      "id": "mont-roucous",
+      "name": "Mont Roucous",
+      "aisle": "boissons",
+      "aliases": [
+        "Société des Eaux de Mont Roucous"
+      ],
+      "brands": [
+        {
+          "name": "Mont Roucous",
+          "source": "https://www.mont-roucous.com/eau-tres-faiblement-mineralisee/eau-minerale-naturelle/histoire-mont-roucous",
+          "verifiedOn": "2026-12-27"
         }
       ],
       "products": 0

@@ -267,6 +267,8 @@
     "naturopera": {"wikidata": [], "articles": []},
     "clarins": {"wikidata": ["Q2975619"], "articles": ["fr:Clarins"]},
     "renova": {"wikidata": ["Q1129700"], "articles": ["fr:Renova (entreprise)"]},
-    "barry-callebaut": {"wikidata": ["Q809018"], "articles": ["fr:Barry Callebaut"]}
+    "barry-callebaut": {"wikidata": ["Q809018"], "articles": ["fr:Barry Callebaut"]},
+    "hormel": {"wikidata": ["Q1454852"], "articles": ["en:Hormel Foods"]},
+    "mont-roucous": {"wikidata": ["Q3046652"], "articles": ["fr:Mont Roucous (eau minérale)"]}
   }
 }
