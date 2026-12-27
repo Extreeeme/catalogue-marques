@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": 2026122702,
+  "version": 2026122703,
   "publishedOn": "2026-12-27",
   "groups": [
     {
@@ -202,7 +202,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 28557
+      "products": 28583
     },
     {
       "id": "ferrero",
@@ -340,7 +340,7 @@
           ]
         }
       ],
-      "products": 6245
+      "products": 6287
     },
     {
       "id": "lactalis",
@@ -516,7 +516,7 @@
           ]
         }
       ],
-      "products": 5649
+      "products": 5659
     },
     {
       "id": "coca-cola",
@@ -635,7 +635,7 @@
           "verifiedOn": "2026-12-24"
         }
       ],
-      "products": 10172
+      "products": 10387
     },
     {
       "id": "danone",
@@ -804,7 +804,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 13071
+      "products": 13085
     },
     {
       "id": "pepsico",
@@ -916,7 +916,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 15287
+      "products": 15312
     },
     {
       "id": "mondelez",
@@ -1072,7 +1072,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 13452
+      "products": 13481
     },
     {
       "id": "mars",
@@ -1274,7 +1274,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 13189
+      "products": 13227
     },
     {
       "id": "unilever",
@@ -1444,7 +1444,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 13582
+      "products": 13673
     },
     {
       "id": "savencia",
@@ -1563,7 +1563,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 2462
+      "products": 2463
     },
     {
       "id": "bel",
@@ -1661,7 +1661,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 3136
+      "products": 3155
     },
     {
       "id": "sodiaal",
@@ -1741,7 +1741,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 3776
+      "products": 3778
     },
     {
       "id": "andros",
@@ -1869,7 +1869,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 2693
+      "products": 2695
     },
     {
       "id": "kraft-heinz",
@@ -1924,7 +1924,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 4043
+      "products": 4046
     },
     {
       "id": "general-mills",
@@ -2006,7 +2006,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 5356
+      "products": 5365
     },
     {
       "id": "ecotone",
@@ -2092,7 +2092,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 4466
+      "products": 4493
     },
     {
       "id": "nutrition-sante",
@@ -2134,7 +2134,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 1669
+      "products": 1670
     },
     {
       "id": "suntory",
@@ -2204,7 +2204,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 3071
+      "products": 3073
     },
     {
       "id": "avril",
@@ -2265,7 +2265,7 @@
           "verifiedOn": "2026-12-24"
         }
       ],
-      "products": 1172
+      "products": 1225
     },
     {
       "id": "bonduelle",
@@ -2283,7 +2283,7 @@
           "verifiedOn": "2026-12-18"
         }
       ],
-      "products": 1900
+      "products": 1903
     },
     {
       "id": "abf",
@@ -2344,7 +2344,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 2736
+      "products": 2737
     },
     {
       "id": "lindt",
@@ -2393,7 +2393,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 6695
+      "products": 6729
     },
     {
       "id": "thai-union",
@@ -2514,7 +2514,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 1419
+      "products": 1424
     },
     {
       "id": "fleury-michon",
@@ -2672,7 +2672,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 2263
+      "products": 2269
     },
     {
       "id": "loreal",
@@ -2798,7 +2798,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 3263
+      "products": 3318
     },
     {
       "id": "casa-tarradellas",
@@ -2878,7 +2878,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 2084
+      "products": 2087
     },
     {
       "id": "tropicana",
@@ -2910,7 +2910,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 1537
+      "products": 1539
     },
     {
       "id": "monster",
@@ -2943,7 +2943,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 1827
+      "products": 1834
     },
     {
       "id": "lipton",
@@ -3001,7 +3001,7 @@
           ]
         }
       ],
-      "products": 3046
+      "products": 3052
     },
     {
       "id": "regilait",
@@ -3090,7 +3090,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 1182
+      "products": 1183
     },
     {
       "id": "lea-nature",
@@ -3138,7 +3138,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 3318
+      "products": 3328
     },
     {
       "id": "happyvore",
@@ -3175,7 +3175,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 773
+      "products": 774
     },
     {
       "id": "st-michel",
@@ -3199,7 +3199,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 900
+      "products": 901
     },
     {
       "id": "pastacorp",
@@ -3269,7 +3269,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 291
+      "products": 292
     },
     {
       "id": "lucien-georgelin",
@@ -3282,7 +3282,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 776
+      "products": 801
     },
     {
       "id": "laita",
@@ -3332,7 +3332,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 403
+      "products": 402
     },
     {
       "id": "copag",
@@ -3345,7 +3345,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 216
+      "products": 217
     },
     {
       "id": "rigoni",
@@ -3358,7 +3358,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 485
+      "products": 487
     },
     {
       "id": "funkie",
@@ -3427,7 +3427,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 349
+      "products": 350
     },
     {
       "id": "terrena",
@@ -3526,7 +3526,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 1201
+      "products": 1203
     },
     {
       "id": "pagen",
@@ -3547,7 +3547,7 @@
           ]
         }
       ],
-      "products": 308
+      "products": 310
     },
     {
       "id": "sill",
@@ -3594,7 +3594,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 3922
+      "products": 3924
     },
     {
       "id": "ldc",
@@ -3632,7 +3632,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 8438
+      "products": 8454
     },
     {
       "id": "agrial",
@@ -3728,7 +3728,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 1450
+      "products": 1451
     },
     {
       "id": "mccormick",
@@ -3746,7 +3746,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 3143
+      "products": 3146
     },
     {
       "id": "gbfoods",
@@ -3785,7 +3785,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 594
+      "products": 595
     },
     {
       "id": "bigard",
@@ -3803,7 +3803,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 3057
+      "products": 3058
     },
     {
       "id": "cofigeo",
@@ -3880,7 +3880,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 4640
+      "products": 4647
     },
     {
       "id": "labeyrie-fine-foods",
@@ -3911,7 +3911,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 1884
+      "products": 1901
     },
     {
       "id": "maisadour",
@@ -3929,7 +3929,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 1443
+      "products": 1444
     },
     {
       "id": "cooperl",
@@ -3965,7 +3965,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 250
+      "products": 251
     },
     {
       "id": "holmarcom",
@@ -3988,7 +3988,7 @@
           "verifiedOn": "2026-12-24"
         }
       ],
-      "products": 17
+      "products": 31
     },
     {
       "id": "chancerelle",
@@ -4044,7 +4044,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 171
+      "products": 172
     },
     {
       "id": "cristal-union",
@@ -4091,7 +4091,7 @@
           "verifiedOn": "2026-12-24"
         }
       ],
-      "products": 141
+      "products": 284
     },
     {
       "id": "triballat-rians",
@@ -4117,7 +4117,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 276
+      "products": 277
     },
     {
       "id": "galapagos",
@@ -4160,8 +4160,7 @@
       "name": "Sweet Products",
       "aisle": "sucre",
       "aliases": [
-        "Baronie",
-        "Stollwerck"
+        "Baronie"
       ],
       "brands": [
         {
@@ -4170,7 +4169,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 480
+      "products": 482
     },
     {
       "id": "storck",
@@ -4214,7 +4213,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 1932
+      "products": 1934
     },
     {
       "id": "decathlon",
@@ -4250,7 +4249,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 4738
+      "products": 4746
     },
     {
       "id": "mccain",
@@ -4266,7 +4265,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 1196
+      "products": 1199
     },
     {
       "id": "red-bull",
@@ -4279,7 +4278,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 1557
+      "products": 1573
     },
     {
       "id": "mutti",
@@ -4308,7 +4307,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 1457
+      "products": 1459
     },
     {
       "id": "rummo",
@@ -4321,7 +4320,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 290
+      "products": 291
     },
     {
       "id": "de-cecco",
@@ -4334,7 +4333,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 705
+      "products": 706
     },
     {
       "id": "ricola",
@@ -4360,7 +4359,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 601
+      "products": 603
     },
     {
       "id": "oatly",
@@ -4373,7 +4372,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 424
+      "products": 425
     },
     {
       "id": "leroux",
@@ -4386,7 +4385,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 75
+      "products": 76
     },
     {
       "id": "thiriet",
@@ -4402,7 +4401,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 2976
+      "products": 2977
     },
     {
       "id": "biocoop",
@@ -4432,7 +4431,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 2689
+      "products": 2692
     },
     {
       "id": "sacla",
@@ -4518,7 +4517,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 33538
+      "products": 33549
     },
     {
       "id": "leclerc",
@@ -4578,7 +4577,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 17459
+      "products": 17464
     },
     {
       "id": "intermarche",
@@ -4712,7 +4711,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 12845
+      "products": 12843
     },
     {
       "id": "cooperative-u",
@@ -4741,7 +4740,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 13367
+      "products": 13377
     },
     {
       "id": "auchan",
@@ -4780,7 +4779,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 17043
+      "products": 17040
     },
     {
       "id": "plesio",
@@ -4826,7 +4825,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 20990
+      "products": 20989
     },
     {
       "id": "lidl",
@@ -5051,7 +5050,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 49469
+      "products": 49607
     },
     {
       "id": "mercadona",
@@ -5078,7 +5077,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 15516
+      "products": 15534
     },
     {
       "id": "francap",
@@ -5093,7 +5092,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 2329
+      "products": 2330
     },
     {
       "id": "aldi",
@@ -5124,7 +5123,7 @@
           "verifiedOn": "2026-12-19"
         }
       ],
-      "products": 28346
+      "products": 28461
     },
     {
       "id": "lavazza",
@@ -5170,7 +5169,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 1767
+      "products": 1792
     },
     {
       "id": "colgate-palmolive",
@@ -5243,7 +5242,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 1359
+      "products": 1374
     },
     {
       "id": "kimberly-clark",
@@ -5288,7 +5287,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 774
+      "products": 781
     },
     {
       "id": "sigma-foods",
@@ -5366,7 +5365,7 @@
           "verifiedOn": "2026-12-24"
         }
       ],
-      "products": 540
+      "products": 573
     },
     {
       "id": "tereos",
@@ -5464,7 +5463,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 807
+      "products": 808
     },
     {
       "id": "monin",
@@ -5488,7 +5487,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 1033
+      "products": 1034
     },
     {
       "id": "sweet-oak",
@@ -5509,7 +5508,7 @@
           "verifiedOn": "2026-12-24"
         }
       ],
-      "products": 180
+      "products": 411
     },
     {
       "id": "sodalis",
@@ -5530,7 +5529,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 92
+      "products": 94
     },
     {
       "id": "lsdh",
@@ -5559,7 +5558,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 345
+      "products": 346
     },
     {
       "id": "haudecoeur",
@@ -5609,7 +5608,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 610
+      "products": 612
     },
     {
       "id": "nissin",
@@ -5625,7 +5624,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 1031
+      "products": 1036
     },
     {
       "id": "nissui",
@@ -5682,7 +5681,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 564
+      "products": 565
     },
     {
       "id": "moulin-des-moines",
@@ -5800,7 +5799,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 547
+      "products": 550
     },
     {
       "id": "coteaux-nantais",
@@ -5816,7 +5815,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 398
+      "products": 400
     },
     {
       "id": "isigny",
@@ -5877,7 +5876,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 188
+      "products": 189
     },
     {
       "id": "kaoka",
@@ -6022,7 +6021,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 426
+      "products": 428
     },
     {
       "id": "cqlp",
@@ -6088,7 +6087,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 2634
+      "products": 2637
     },
     {
       "id": "ikea",
@@ -6103,7 +6102,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 1201
+      "products": 1214
     },
     {
       "id": "gastromer",
@@ -6144,7 +6143,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 110
+      "products": 111
     },
     {
       "id": "grain-de-sail",
@@ -6301,7 +6300,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 2347
+      "products": 2396
     },
     {
       "id": "henkel",
@@ -6394,7 +6393,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 1024
+      "products": 1033
     },
     {
       "id": "reckitt",
@@ -6439,7 +6438,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 522
+      "products": 523
     },
     {
       "id": "vestacy",
@@ -6474,7 +6473,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 127
+      "products": 129
     },
     {
       "id": "essity",
@@ -6629,7 +6628,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 275
+      "products": 277
     },
     {
       "id": "ac-marca",
@@ -6644,7 +6643,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 64
+      "products": 65
     },
     {
       "id": "werner-mertz",
@@ -6695,7 +6694,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 258
+      "products": 264
     },
     {
       "id": "pierre-fabre",
@@ -6731,7 +6730,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 341
+      "products": 349
     },
     {
       "id": "expanscience",
@@ -6761,7 +6760,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 425
+      "products": 430
     },
     {
       "id": "nuxe",
@@ -6791,7 +6790,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 113
+      "products": 114
     },
     {
       "id": "weleda",
@@ -6827,7 +6826,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 172
+      "products": 174
     },
     {
       "id": "sarbec",
@@ -6842,7 +6841,7 @@
           "verifiedOn": "2026-12-20"
         }
       ],
-      "products": 72
+      "products": 73
     },
     {
       "id": "naturopera",
@@ -6921,7 +6920,7 @@
           "verifiedOn": "2026-12-24"
         }
       ],
-      "products": 0
+      "products": 345
     },
     {
       "id": "hormel",
@@ -6937,7 +6936,7 @@
           "verifiedOn": "2026-12-27"
         }
       ],
-      "products": 0
+      "products": 917
     },
     {
       "id": "mont-roucous",
@@ -6953,7 +6952,7 @@
           "verifiedOn": "2026-12-27"
         }
       ],
-      "products": 0
+      "products": 10
     }
   ]
 }
