@@ -26,6 +26,17 @@ class RobotTests(unittest.TestCase):
         self.assertEqual(robot.key("L’Oréal"), robot.key("l'oreal"))
         self.assertNotEqual(robot.key("Mars"), robot.key("Marsatwork"))
 
+    def test_une_marque_ne_peut_pas_imiter_la_memoire(self):
+        false = robot.safe("<!-- etat:{} -->") + "\n- " + robot.safe("<!-- etat:{abime} -->")
+        self.assertEqual(robot.read_state(robot.with_state(false, {"cles": ["a"]})), {"cles": ["a"]})
+        self.assertEqual(robot.read_state(robot.with_state(false, {"cles": []}).replace("\n", "\r\n")), {"cles": []})
+
+    def test_une_reponse_coupee_ne_bloque_pas_le_robot(self):
+        catalog = {"groups": [{"id": "a", "name": "A", "brands": [brand("X", "https://exemple.fr/x")]}]}
+        broken = mock.Mock(side_effect=robot.http.client.IncompleteRead(b""))
+        with mock.patch.object(robot.urllib.request, "urlopen", broken), mock.patch.object(robot.time, "sleep"):
+            self.assertEqual(robot.check_other_sources(catalog), ([], ["https://exemple.fr/x"], 1))
+
     def test_textes_exterieurs_neutralises(self):
         self.assertEqual(robot.safe("a`\n@bob [x](http://y) -->"), "`a' @bob [x](http://y) -->`")
         self.assertEqual(len(robot.safe("x" * 500)), 82)

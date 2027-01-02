@@ -4,7 +4,7 @@
 Le robot ne modifie jamais catalog.json. Sans option, il affiche son rapport.
 Avec --publier, il ouvre une « issue » GitHub, seulement s'il y a du nouveau.
 """
-import argparse, collections, concurrent.futures, datetime, html, json, os, pathlib, re, subprocess, sys, time
+import argparse, collections, concurrent.futures, datetime, html, http.client, json, os, pathlib, re, subprocess, sys, time
 import unicodedata, urllib.error, urllib.parse, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -61,9 +61,9 @@ def get(url, data=None, tries=4, agent=AGENT):
                 raise
             retry = error.headers.get("Retry-After") or ""
             time.sleep(max(min(int(retry), 60) if retry.isdigit() else 0, 10 * 2 ** attempt))
-        except (OSError, TimeoutError):
+        except (OSError, http.client.HTTPException) as error:
             if attempt == tries - 1:
-                raise
+                raise OSError(f"lecture impossible : {error!r}") from error
             time.sleep(5 * 2 ** attempt)
 
 
@@ -340,7 +340,7 @@ def check_other_sources(catalog):
                 result.append(page_item(url, "introuvable", brands))
             else:
                 unread.append(url)
-        except OSError:
+        except (OSError, ValueError):
             unread.append(url)
         time.sleep(0.5)
     return result, unread, len(uses)
@@ -412,7 +412,8 @@ def with_state(body, state):
 
 
 def read_state(body):
-    found = re.search(r"<!-- etat:(\{.*\}) -->", body or "")
+    """La dernière ligne seulement : un nom de marque venu d'Internet peut imiter cette marque au milieu du rapport."""
+    found = re.search(r"(?:^|\n)<!-- etat:(\{.*\}) -->\s*\Z", body or "")
     return json.loads(found.group(1)) if found else {}
 
 
